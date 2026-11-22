@@ -1,6 +1,6 @@
 // Talk Box service worker: precache the app shell, serve cache-first, refresh in the background.
 // Bump VERSION when you ship new files so old caches are removed.
-const VERSION = 'talkbox-v2';
+const VERSION = 'talkbox-v3';
 const SHELL = [
   './',
   './index.html',

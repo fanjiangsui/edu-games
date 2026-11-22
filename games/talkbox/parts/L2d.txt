@@ -1,0 +1,40 @@
+fp|daily|有些人覺得「忙」是一種驕傲，也有些人覺得是一種負擔。最近的你，比較像哪一種？|Some people wear being busy as a badge of honor, others feel it as a burden. Lately, which one are you?
+fp|value|如果有一天你突然多出一整個下午的空白，沒有任何人需要你，你會怎麼用它？這代表你需要什麼？|If you suddenly had a whole free afternoon and nobody needed you, how would you use it? What does that say about what you need?
+fp|curious|有一件事你以前覺得理所當然，後來才發現其實很不容易。那是什麼？是什麼讓你改變看法？|What is something you once took for granted but later realized was hard? What changed your mind?
+f|memory|想一個小時候家裡才有的規矩或習慣。當時你覺得很煩，現在回頭看，你怎麼想？|Think of a rule or habit from your childhood home. It annoyed you then. How do you see it now?
+f|feel|有哪一次你以為自己會被罵，結果大人卻沒有罵你？你當時心裡在想什麼？|Was there a time you expected to be scolded but the adult did not? What were you thinking at that moment?
+f|value|如果可以選一件事，讓全家人每個星期都固定一起做，你會選什麼？為什麼是它？|If you could pick one thing for the whole family to do together every week, what would it be and why?
+f|curious|大人做的哪一個決定，是你小時候看不懂、長大之後才明白的？|Which decision made by an adult did you not understand as a kid but understand now?
+f|dream|二十年後，你希望孩子或晚輩怎麼形容我們現在這個家？你願意為這個畫面現在做點什麼？|Twenty years from now, how would you like the younger ones to describe our home today? What would you do now to make that true?
+p|daily|你有沒有一個只在特定場合才會出現的「另一個自己」，例如工作時或面對陌生人時？那個人和平常的你差在哪？|Do you have another version of yourself that only shows up in certain settings, like at work or with strangers? How is that person different?
+p|feel|回想一次你明明很在意、卻假裝不在意的事。如果當時有人看穿你，你會希望他怎麼做？|Think of something you cared about but pretended not to. If someone had seen through you, what would you have wanted them to do?
+p|value|你覺得好朋友之間，「說實話」和「保護對方的心情」哪一個更重要？有沒有哪一次你做了取捨？|Between good friends, which matters more: telling the truth or protecting feelings? Was there a time you had to choose?
+p|curious|你身邊有沒有一個人，他的生活方式和你完全不同，卻讓你很好奇？你最想問他什麼？|Is there someone in your life who lives very differently from you and makes you curious? What would you most like to ask?
+p|memory|有沒有一個陌生人，只跟你相處過幾分鐘，卻讓你記到現在？他做了什麼？|Has a stranger spent only a few minutes with you but stayed in your memory? What did they do?
+p|dream|如果有一年可以不用煩惱收入，你會用這一年做什麼？一年後你希望自己有什麼不一樣？|If you had one year free of money worries, what would you do with it? How would you want to be different afterward?
+fp|feel|有哪一種小小的稱讚，會讓你開心一整天？你希望誰常常對你說？|What kind of small compliment can make your whole day? Who do you wish would say it more often?
+fp|fun|如果可以把人生中某一個普通的日子重新過一遍，你會選哪一天？你想在那天多做什麼？|If you could relive one ordinary day from your life, which would you pick? What would you do more of?
+fp|curious|你覺得十年前的自己，看到今天的你，最驚訝的會是哪一點？最失望的呢？|What would the you from ten years ago be most surprised by today? And most disappointed by?
+fp|value|有些事「做了很累，不做又過意不去」。你最近有哪一件？你打算怎麼處理？|Some things are tiring to do but feel wrong to skip. What is one for you lately, and how will you handle it?
+fp|daily|你有沒有一個每天都會做、做完心情就會好一點的小儀式？它是怎麼開始的？|Do you have a small daily ritual that lifts your mood? How did it begin?
+fp|memory|想一個你很久沒有聯絡、卻偶爾會想起的人。你想起他時通常是什麼情境？如果能傳一句話給他，你會說什麼？|Think of someone you have not contacted in a long time but sometimes remember. When do you think of them? If you could send one sentence, what would it be?
+fp|feel|有沒有一首歌或一個味道，一出現就會把你帶回某段時光？那段時光裡的你是什麼樣子？|Is there a song or a smell that instantly takes you back to a certain time? What were you like back then?
+fp|curious|你覺得現在的年輕人和我們當年最大的差別是什麼？這個差別是好還是壞，還是兩者都有？|What do you think is the biggest difference between young people today and us back then? Is it good, bad, or both?
+fp|value|如果要用三個詞形容「過得好」的一天，你會選哪三個？它們和一年前一樣嗎？|If you had to describe a good day in three words, which would you choose? Are they the same as a year ago?
+fp|fun|如果你的人生是一部電影，現在這一段會是哪個類型的橋段？接下來你希望劇情怎麼發展？|If your life were a movie, what kind of scene would this part be? How would you like the plot to go next?
+fp|daily|最近有哪一次你原本不想出門，出去之後卻很慶幸？是什麼讓你改變了心情？|Was there a recent time you did not want to go out but were glad you did? What changed your mood?
+fp|dream|你有沒有一個「如果現在不開始，以後可能就不會做」的念頭？它還在嗎？卡住你的是什麼？|Is there an idea you feel you will never act on if you do not start now? Is it still alive? What is holding you back?
+fp|memory|你人生中學到最有用的一課，是從一次失敗還是一次成功得來的？當時發生了什麼事？|Was the most useful lesson of your life learned from a failure or a success? What happened?
+fp|value|你願意為了什麼事花「比較貴」的錢，而且覺得值得？這件事反映了你重視什麼？|What would you happily pay extra for and feel it is worth it? What does that say about what you value?
+fp|feel|你有沒有被誤會過、卻一直沒有解釋？時間久了，你還在意嗎？|Have you ever been misunderstood and never explained? After all this time, do you still care?
+fp|curious|如果可以偷看一天別人的生活，你想看誰的？你想知道他每天在煩惱什麼？|If you could peek into someone else's life for a day, whose would it be? What would you want to learn about their worries?
+f|fun|如果全家人要一起開一間店，你覺得會開什麼？每個人負責什麼角色？|If the whole family opened a shop together, what would it sell? What role would each person play?
+f|daily|你覺得我們家吃飯的時候，最常聊什麼？有沒有哪個話題，是我們一直沒有聊過、其實很想聊的？|What do we usually talk about at the dinner table? Is there a topic we have never discussed but you would like to?
+p|fun|如果我們要一起規劃一趟「完全不看攻略」的旅行，你最擔心什麼？你覺得最可能發生什麼好事？|If we planned a trip without reading any guides, what would worry you most? What good thing might happen?
+p|daily|你覺得我們認識這麼久，有哪一件事是我們從來沒有真正聊開過的？現在想聊嗎？|After knowing each other this long, what is something we have never really talked through? Would you want to now?
+p|feel|最近有沒有哪個瞬間，你很想找人說話，卻不知道該找誰？你希望那個人是什麼樣子？|Lately, was there a moment you wanted to talk to someone but did not know who? What would that person be like?
+p|value|你覺得「成功」這個詞，這幾年對你的意思有沒有改變？是哪件事讓你改變的？|Has the meaning of success changed for you in recent years? What changed it?
+p|curious|你有沒有一個只有你自己知道的小堅持？別人不理解也沒關係，你為什麼不想放掉它？|Do you have a small personal stubbornness that only you understand? Why do you not want to let it go?
+p|dream|如果要為自己寫一句五十年後的墓誌銘，你想寫什麼？你現在的日子離它近嗎？|If you wrote your own epitaph for fifty years from now, what would it say? Is your life today close to it?
+p|memory|你記得哪一次有人在你最狼狽的時候幫了你？你後來有沒有機會回報，或者幫別人做同樣的事？|Do you remember someone helping you at your lowest point? Did you get the chance to repay them or help someone else the same way?
+fp|fun|如果你可以對全世界下一道小小的禁令，只有一條，你會禁止什麼？理由是什麼？|If you could issue one small ban to the whole world, what would you ban and why?

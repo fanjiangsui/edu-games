@@ -1,0 +1,98 @@
+fp|fun|如果你可以讓一個日常小東西突然會說話，例如冰箱、鬧鐘或拖鞋，你選哪一個？它第一句話會說什麼？|If you could make one everyday object suddenly talk, like the fridge, alarm clock, or slippers, which would you pick? What would its first sentence be?
+fp|fun|假設你開了一間只賣一種東西的店，店名很奇怪卻生意很好。你賣什麼？店名叫什麼？|Imagine you run a shop that sells only one thing, with a strange name but great business. What do you sell, and what is it called?
+fp|daily|早上起床後的前十分鐘，你通常在做什麼？如果可以重新安排，你想換成什麼？|What do you usually do in the first ten minutes after waking up? If you could redo it, what would you swap in?
+fp|fun|如果世界上所有的路都變成溜滑梯，你的上班或上學路線會變成什麼樣子？|If every road in the world became a slide, what would your commute to work or school look like?
+fp|fun|你覺得如果動物可以開口說一句人話，貓、狗、鴿子各自最想說什麼？|If animals could say one human sentence, what would a cat, a dog, and a pigeon each want to say?
+fp|daily|你最近吃過最意外好吃的東西是什麼？是在什麼情況下遇到的？|What is the most unexpectedly delicious thing you ate recently? How did you come across it?
+fp|fun|如果你可以為自己的家發明一個全新的規定，一個好玩的就好，你會訂什麼？|If you could invent one brand-new, fun rule for your home, what would it be?
+fp|fun|假如你被一個神祕的小盒子選中，裡面每天會出現一件小東西，你希望今天是什麼？|Suppose a mysterious box picks you and a small item appears inside each day. What would you hope appears today?
+fp|daily|你有沒有一個只有自己才懂的小習慣，例如吃飯的順序或穿襪子的方式？說說看。|Do you have a quirky habit only you understand, like the order you eat or how you put on socks? Tell us about it.
+fp|fun|如果你可以在任何一個地方蓋一棟樹屋，你會選哪裡？裡面一定要有什麼東西？|If you could build a treehouse anywhere, where would it be? What must it have inside?
+fp|fun|你覺得如果雲可以吃，會是什麼口味？下雨天又會變成什麼樣子？|If clouds were edible, what would they taste like? What would rainy days turn into?
+fp|daily|這個星期有沒有一個小瞬間，讓你覺得「今天的天氣真好」或「今天運氣真好」？|Was there a small moment this week when you thought, what great weather or what good luck today?
+fp|fun|如果你可以選一種特別的聲音當成你的手機鈴聲，例如雞叫或海浪，你選哪一種？|If you could choose an unusual sound as your ringtone, like a rooster or ocean waves, which would you pick?
+fp|fun|假設你要在一分鐘內向外星人介紹地球上的一種食物，你會選哪一種？怎麼介紹？|Suppose you had one minute to introduce an Earth food to aliens. Which would you pick and how would you describe it?
+fp|daily|你最常把東西放在哪裡之後就找不到？你有什麼找回東西的獨門方法嗎？|Where do you most often put things and then lose them? Do you have a secret way of finding them?
+fp|fun|如果你每天可以多出一個小時，只能拿來做開心但沒什麼用的事，你會做什麼？|If you got one extra hour every day, only for fun and useless things, what would you do?
+fp|fun|如果你的名字可以換成任何一個詞，例如「彩虹」或「大象」，你想叫什麼？為什麼？|If you could change your name to any word, like Rainbow or Elephant, what would you pick and why?
+fp|daily|你覺得自己煮的哪一道菜或做的哪一件小事，是真的很拿手的？|What dish you cook or small thing you do do you think you are genuinely good at?
+fp|fun|假設明天全世界都禁止說「好累」這兩個字，你會用什麼新的說法代替？|Suppose tomorrow the phrase "so tired" is banned everywhere. What would you say instead?
+fp|fun|如果你養的寵物可以選一個特別的超能力，但不能太危險，你希望牠有什麼？|If your pet could have one special superpower that is not too dangerous, what would you want it to be?
+fp|daily|你有沒有一個覺得很神奇、但別人都覺得很普通的東西？是什麼？|Is there something you find amazing that most people think is ordinary? What is it?
+fp|fun|如果你可以讓時間在一個場景暫停三十秒，你想暫停哪個畫面？暫停時你想做什麼？|If you could pause time for thirty seconds in one scene, which scene would it be? What would you do while paused?
+fp|fun|想像你走進一間每個房間都有不同天氣的屋子，你最想進哪一間？裡面有什麼？|Imagine a house where every room has a different weather. Which room would you enter first, and what is inside?
+fp|daily|你這輩子吃過最奇怪、卻很喜歡的食物搭配是什麼？|What is the strangest food combination you have ever eaten that you actually liked?
+fp|fun|如果你要為自己的生日發明一個新的慶祝方式，不吃蛋糕，你會怎麼慶祝？|If you invented a new way to celebrate your birthday without cake, how would you do it?
+fp|fun|假如你的影子有自己的個性，你覺得它會是個什麼樣的角色？|If your shadow had its own personality, what kind of character would it be?
+fp|daily|你有沒有一首會一直在腦袋裡重複播放的歌？最近是哪一首？|Is there a song that keeps playing on repeat in your head? Which one lately?
+fp|fun|如果你有一天可以變成一個很小的人，只有手指那麼大，你最想探險家裡的哪個地方？|If you could be finger-sized for a day, which part of your home would you most want to explore?
+fp|fun|如果你收到一封來自一百年後的信，你覺得裡面第一句話會寫什麼？|If you received a letter from a hundred years in the future, what do you think its first line would say?
+fp|fun|如果你是一座城市的市長，可以訂一個全城都要做的怪規定，你會訂什麼？|If you were a city mayor and could set one weird rule for everyone, what would it be?
+fp|daily|在你的包包或口袋裡，現在有什麼東西是你覺得「其實可以不用帶」的？|What is in your bag or pocket right now that you probably do not need to carry?
+fp|fun|如果可以選一個顏色來代表你今天的心情，你選什麼顏色？為什麼？|If you could pick a color for today's mood, what would it be and why?
+fp|fun|假設你的房間可以隨時變成另一個主題，例如海底或太空，你今天想變成什麼？|If your room could switch themes anytime, like the deep sea or outer space, what would you pick today?
+fp|daily|你最近有沒有笑到肚子痛或差點笑出聲來的時刻？發生了什麼事？|Did you recently laugh until your stomach hurt or nearly burst out laughing? What happened?
+fp|fun|如果有一種新的節日由你來決定，它的名字和慶祝方式會是什麼？|If you got to create a new holiday, what would its name and traditions be?
+fp|fun|如果你有一支可以讓任何東西變大或變小的魔法筆，你第一個想改變什麼？|If you had a magic pen that makes anything bigger or smaller, what would you change first?
+fp|daily|你最喜歡哪一種天氣？那種天氣裡你通常會做什麼事？|What is your favorite kind of weather? What do you usually do in it?
+fp|fun|假設你可以和一個卡通角色交換一天的生活，你想換成誰？你最期待什麼？|Suppose you could swap lives for a day with a cartoon character. Who would you pick and what would you look forward to?
+fp|fun|如果你可以讓一個地方永遠停留在你最喜歡的季節，你選哪裡？是哪個季節？|If you could keep one place in your favorite season forever, which place and which season?
+fp|daily|你覺得家裡哪一個角落最舒服？你通常在那裡做什麼？|Which corner of your home feels most comfortable? What do you usually do there?
+fp|fun|如果你可以發明一種新運動，規則要很好笑，你會怎麼設計？|If you invented a new sport with funny rules, how would you design it?
+fp|fun|如果你可以給你最喜歡的食物取一個新名字，要讓人一聽就想吃，你會叫它什麼？|If you could rename your favorite food so people instantly want to eat it, what would you call it?
+fp|daily|你有沒有曾經因為記錯日子或時間而鬧過笑話？發生了什麼事？|Have you ever made a funny mistake by mixing up a date or time? What happened?
+fp|fun|如果你可以在天空畫一個圖案讓全世界都看見，你會畫什麼？|If you could draw one picture in the sky for the whole world to see, what would you draw?
+fp|fun|如果每個人頭上都會浮出今天心情的小圖示，你覺得你今天頭上是什麼？|If everyone had a little icon above their head showing today's mood, what would yours be?
+fp|daily|你最近有沒有學會一件很小、但讓你有成就感的事？|Did you recently learn something small that gave you a sense of achievement?
+fp|fun|如果有一天你可以決定全家的晚餐菜單，不考慮健康，你會點什麼？|If you could choose the family dinner menu one day without caring about health, what would you order?
+fp|fun|如果可以把一個你討厭的聲音換成你喜歡的聲音，你想把什麼換成什麼？|If you could swap a sound you dislike for one you like, what would you swap for what?
+fp|daily|你出門前一定要做的一件小事是什麼？沒做到會怎樣？|What is one small thing you must do before leaving the house? What happens if you skip it?
+fp|fun|假設你要在海邊撿到一個瓶中信，你希望裡面寫的是什麼？|Suppose you find a message in a bottle on the beach. What would you hope it says?
+fp|fun|如果你的口袋可以裝下任何一件東西，不管多大，你會先裝什麼？|If your pocket could hold anything no matter how big, what would you put in first?
+fp|daily|你覺得一天當中，哪一個小時最適合發呆？你發呆時通常在想什麼？|Which hour of the day is best for zoning out? What do you usually think about?
+fp|fun|如果你可以讓一個玩具變成真的，你會選哪一個？你會跟它做什麼？|If you could make one toy real, which would you choose? What would you do with it?
+fp|fun|如果你每天都要穿一種固定的怪衣服，例如恐龍裝，你覺得你可以接受幾天？|If you had to wear a silly outfit every day, like a dinosaur costume, how many days could you handle?
+fp|daily|你最近一次有被某個很小的細節感動到是什麼時候？|When were you last touched by a very small detail?
+fp|fun|如果你可以選一個地方，讓所有人到那裡都只能講悄悄話，你會選哪裡？|If you could pick a place where everyone has to whisper, where would it be?
+fp|fun|假設你家附近突然多了一座神奇的公園，裡面的設施和別的地方都不一樣，你猜裡面有什麼？|Suppose a magical park suddenly appeared near your home with rides unlike any other. What do you think is inside?
+fp|daily|你平常放鬆的時候，是比較喜歡動一動還是完全不動？哪一種更適合你？|When you relax, do you prefer moving around or staying completely still? Which suits you better?
+fp|fun|如果可以給一個月亮上的住戶寫一封信，你會寫什麼？|If you could write a letter to someone living on the moon, what would you write?
+fp|daily|你覺得自己做什麼事的時候，最容易忘記時間？|What do you do that makes you lose track of time most easily?
+fp|fun|如果你有一台可以一秒鐘到任何地方的門，你今天最想去哪裡吃飯？|If you had a door that takes you anywhere in a second, where would you go to eat today?
+fp|fun|假設明天起所有的會議或功課都可以用唱的完成，你會唱什麼風格？|Suppose from tomorrow all meetings or homework could be done by singing. What style would you sing in?
+fp|daily|你最近有沒有一次用很簡單的方式，讓自己的心情變好？|Did you recently lift your mood in a very simple way?
+fp|fun|如果你可以選一種動物來當你的座騎去上班或上學，你選哪一種？|If you could pick an animal to ride to work or school, which would you choose?
+fp|fun|如果你可以把一種味道裝進瓶子帶走，你想裝哪一種？|If you could bottle one smell and keep it, which would you choose?
+fp|daily|你有沒有一個每次聽到就會心情變好的聲音？|Is there a sound that always makes you feel better when you hear it?
+fp|fun|如果你可以選一個很普通的日子，讓它變成一年一次的全民慶典，你選哪天？|If you could turn an ordinary day into a yearly national celebration, which day would you pick?
+fp|fun|如果你一醒來發現自己的頭髮變成了一種奇怪的顏色，你希望是什麼顏色？你會怎麼過這一天？|If you woke up with hair in a strange color, what color would you hope for? How would you spend the day?
+fp|daily|你有沒有曾經因為太餓或太睏，做出一個很好笑的決定？|Have you ever made a funny decision because you were too hungry or too sleepy?
+fp|fun|如果可以選三樣東西帶到無人島，不可以選手機，你會帶什麼？為什麼？|If you could take three things to a deserted island, not including a phone, what would you bring and why?
+fp|fun|如果你可以聽懂一種平常聽不懂的聲音，例如風聲或機器聲，你選哪一種？你想聽到什麼？|If you could understand a sound you usually cannot, like wind or machines, which would you pick? What would you hope to hear?
+fp|daily|你有沒有一個最近發現的小地方，例如一間店或一條小路，讓你很想帶別人去？|Have you recently discovered a small place, like a shop or lane, that you want to take others to?
+fp|fun|如果你可以發明一個讓大家少吵架的小物件，你會設計成什麼樣子？|If you could invent a small gadget that makes people argue less, what would it look like?
+fp|fun|如果你要和一個玩偶合照，你希望那個玩偶有什麼特別的表情或姿勢？|If you were taking a photo with a stuffed toy, what special expression or pose would you want it to have?
+fp|daily|在你吃過的早餐裡，哪一種讓你一天都很有精神？|Which breakfast you have eaten kept you energized all day?
+fp|fun|假如有一天所有的手機都消失了，你覺得今天會發生什麼好玩的事？|If all phones disappeared one day, what fun things do you think would happen today?
+fp|fun|如果你要為一個很普通的東西辦一場頒獎典禮，你會頒獎給什麼？獎項叫什麼？|If you held an award ceremony for an ordinary object, what would you honor and what would the award be called?
+fp|daily|你最近有沒有看到、聽到或吃到什麼，讓你覺得「這個我要記下來」？|Did you recently see, hear, or eat something you thought was worth remembering?
+fp|fun|如果可以選一個魔法限制，例如只能在下雨天用魔法，你覺得哪個限制最有趣？|If your magic had a funny limit, like only working on rainy days, which limit would be the most fun?
+fp|fun|如果你可以把今天的午餐變成任何一個童話故事裡的食物，你選哪一個？|If you could turn today's lunch into food from any fairy tale, which would you choose?
+fp|daily|你有沒有一個覺得自己「很會」、但別人常常不知道的小專長？|Do you have a small talent you are good at but others rarely know about?
+fp|fun|如果你只能用表情和動作，不能說話，向我們介紹你今天最好的一件事，你會怎麼演？|If you could only use expressions and gestures, how would you act out the best thing about your day?
+fp|fun|假設你找到一張寶藏地圖，起點是你家附近的某個地方，你猜寶藏藏在哪裡？|Suppose you find a treasure map starting near your home. Where do you think the treasure is hidden?
+fp|daily|你有沒有一件特別喜歡的舊東西，一直捨不得丟？它有什麼故事？|Do you have a favorite old thing you cannot bear to throw away? What is its story?
+fp|fun|如果你可以替一個動物設計一件衣服，你會幫哪一種動物設計？長什麼樣子？|If you could design clothing for an animal, which animal and what would it look like?
+fp|fun|如果你要跟一個大怪獸成為朋友，你會怎麼跟牠打招呼？你們會一起做什麼？|If you were going to befriend a giant monster, how would you greet it? What would you do together?
+fp|daily|你覺得人在什麼時候最容易笑？是跟誰在一起的時候？|When do you think people laugh most easily? Who are they usually with?
+fp|fun|如果可以替自己的一天選擇「重播」，你想重播今天哪一段？|If you could replay one part of today, which part would it be?
+fp|fun|如果你可以讓一天有三十個小時，多出來的六個小時你想怎麼分配？|If a day had thirty hours, how would you spend the extra six?
+fp|daily|你這個月有沒有一次，覺得自己做了一件很小但很貼心的事？|Did you do something small but thoughtful this month?
+fp|fun|如果你的床可以飛，你想帶它去哪裡睡一晚？|If your bed could fly, where would you take it for a night's sleep?
+fp|fun|如果你可以為自己的家人們每個人取一個超級英雄的名字，你會取什麼？|If you gave each family member a superhero name, what would they be?
+fp|daily|最近有哪一件事，你本來覺得會很無聊，結果卻出乎意料地有趣？|Was there something you expected to be boring that turned out surprisingly fun?
+fp|fun|如果你可以選一種大自然的聲音當成每天的背景音樂，你選什麼？|If you could choose a sound of nature as everyday background music, what would you pick?
+fp|fun|如果你一天只能用一種顏色的東西，你選什麼顏色？你的一天會變成什麼樣子？|If you could only use things of one color for a day, which color? What would your day look like?
+fp|daily|你有沒有一個每次想到就會偷偷笑的回憶？|Do you have a memory that always makes you smile secretly?
+fp|fun|假設你可以和一棵樹聊天，你想問牠什麼？你猜牠會怎麼回答？|Suppose you could chat with a tree. What would you ask, and how do you think it would answer?
+fp|fun|如果你要設計一個從來沒有人看過的新玩具，它的玩法是什麼？|If you designed a toy nobody has ever seen, how would it be played?

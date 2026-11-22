@@ -1,0 +1,59 @@
+fp|feel|有沒有一件事，你一直告訴自己「已經沒事了」，但其實每次想到還是會有點難受？你希望有人怎麼陪你面對？|Is there something you keep telling yourself you are over, yet it still hurts a little each time? How would you want someone to be there for you?
+fp|value|你願意為了維持一段關係，放下多少自己的原則？你的底線在哪裡？|How much of your principles would you give up to keep a relationship? Where is your line?
+fp|memory|回頭看人生，有沒有一個轉折，當時看起來是壞事，後來卻變成好事？你是什麼時候發現的？|Looking back, was there a turning point that seemed bad at the time but turned out well? When did you realize it?
+fp|dream|如果你知道自己只剩五年可以好好生活，你會立刻停止做什麼？又會馬上開始做什麼？|If you knew you had five good years left, what would you stop doing right away, and what would you start?
+fp|feel|你有沒有曾經很羨慕某個人，後來才知道他也有你想不到的難處？那次經驗改變了你什麼？|Have you ever envied someone, then learned they had struggles you never imagined? How did that change you?
+fp|value|你覺得「原諒」和「忘記」差在哪裡？有沒有一件事，你只做到了其中一個？|What is the difference between forgiving and forgetting? Is there something where you managed only one of them?
+fp|curious|你覺得自己最大的盲點是什麼？如果有人願意誠實告訴你，你準備好聽了嗎？|What do you think is your biggest blind spot? If someone honestly told you, would you be ready to hear it?
+fp|daily|你最近一次沒有為了讓別人舒服，而選擇說出真心話是什麼時候？說完之後發生了什麼？|When did you last say what you truly thought instead of making others comfortable? What happened afterward?
+fp|dream|你有沒有為了現實，放棄過一個很想做的事？如果可以重新選一次，你會怎麼選？|Did you ever give up something you wanted because of reality? If you could choose again, what would you do?
+fp|memory|有沒有哪一句別人隨口說的話，後來影響了你好幾年？你覺得對方知道嗎？|Was there an offhand remark that shaped you for years? Do you think they knew?
+fp|feel|你覺得自己最常用什麼方式逃避不舒服的感覺？這個方法真的有幫到你嗎？|How do you most often avoid uncomfortable feelings? Does it actually help?
+fp|value|人到了某個年紀，會開始發現有些人只能陪你一段路。你怎麼看待「漸行漸遠」這件事？|At some point you realize some people only walk with you for part of the way. How do you see people drifting apart?
+fp|curious|你覺得我們每個人心裡，是不是都有一個不太想讓別人看到的角落？你的是什麼樣子？願意說多少都可以。|Do you think everyone has a corner they would rather not show? What does yours look like? Share as much as you like.
+fp|daily|你這個月有沒有哪一天，其實想要被人問一句「你還好嗎」？你希望是誰問的？|Was there a day this month you wished someone would ask if you were okay? Who would you want it to be?
+fp|dream|如果可以向十年後的自己提出一個要求，你會要求什麼？你現在準備好為它付出什麼了？|If you could make one demand of your future self ten years from now, what would it be? What are you ready to give for it today?
+fp|memory|有沒有一個決定，你到現在還是不確定當初對不對？你現在還會想起它嗎？|Is there a decision you are still unsure was right? Do you still think about it?
+fp|value|你覺得「被需要」和「被愛」有什麼不同？你現在比較缺哪一個？|What is the difference between being needed and being loved? Which one do you lack more right now?
+fp|feel|當你很累的時候，你比較希望有人陪你說話，還是安靜待在你旁邊？這個答案有隨年紀改變嗎？|When you are exhausted, do you prefer someone to talk with you or quietly sit nearby? Has your answer changed with age?
+fp|curious|你覺得自己最像父母之中的哪一位？有哪些地方，是你一直努力不想變成他們的樣子？|Which parent do you resemble most? In what ways have you tried hard not to become like them?
+fp|dream|如果有一天你不再需要證明自己，你會想過什麼樣的日子？你現在離那樣的日子有多遠？|If one day you no longer needed to prove yourself, what kind of life would you want? How far are you from it now?
+f|feel|有哪一件事，你小時候很想讓爸媽知道，卻一直沒有說？現在還想說嗎？|Was there something you wanted your parents to know as a child but never said? Do you still want to say it?
+f|memory|你記得爸媽哪一次為你做了一件很不容易的事，而當時的你沒有發現？現在回頭看，你想對他們說什麼？|Do you remember a time your parents did something hard for you that you did not notice then? What would you tell them now?
+f|value|你希望孩子或晚輩從我們身上學到什麼？你覺得我們現在的樣子，有做到嗎？|What do you hope the younger ones learn from us? Do you think we live up to it today?
+f|curious|在這個家裡，有哪一件事是大家都知道、卻都不太說出口的？你覺得為什麼會這樣？|Is there something in our family that everyone knows but nobody says? Why do you think that is?
+f|dream|你希望十年後的我們，一家人相處的樣子和現在有什麼不一樣？我們現在可以先做哪一小步？|How would you like our family to be together ten years from now compared with today? What small step can we take first?
+f|daily|最近有沒有哪一次，你覺得自己對家人說話太急、太重？你希望下次怎麼說？|Lately, was there a time you spoke too quickly or harshly to family? How would you like to say it next time?
+f|feel|你有沒有一個願望，是希望家人不用為你操心？你覺得這個願望，有沒有一點壓力？|Do you have a wish that your family never has to worry about you? Does that wish carry some pressure?
+f|memory|想一個全家人一起經歷過的難關。現在回頭看，那次讓我們變得更靠近還是更疏遠？|Think of a hard time our family went through together. Looking back, did it bring us closer or push us apart?
+p|feel|在我們的友情裡，有沒有哪一次你其實有點受傷，但選擇不說？現在說出來，你覺得會怎樣？|Was there a time in our friendship you were a little hurt but chose not to say? How do you think it would go if you said it now?
+p|value|你覺得我們的友情，是靠什麼撐過這些年的？如果有一天它變淡了，你覺得最可能是因為什麼？|What do you think has carried our friendship through the years? If it ever faded, what would most likely be the reason?
+p|curious|你覺得我有哪一個優點，是我自己可能沒有發現的？又有沒有一個你一直不好意思提的缺點？|What strength of mine do you think I have not noticed? And is there a weakness you were too shy to mention?
+p|memory|你記得我們第一次真正有「這個人可以當朋友」的瞬間嗎？當時發生了什麼事？|Do you remember the moment you first thought, this person could be a real friend? What happened?
+p|dream|你希望我們十年後的友情是什麼樣子？有沒有什麼是你現在就想為它準備的？|What do you hope our friendship looks like in ten years? Is there something you would like to prepare for it now?
+p|daily|你最近有沒有想過要跟我求助，卻覺得「這樣會不會太麻煩」？可以現在說說嗎？|Lately, did you think of asking me for help but worry it would be too much? Can you say it now?
+p|feel|當我不在你身邊的時候，你最想念我們之間的哪一個習慣或默契？|When I am not around, which habit or unspoken understanding between us do you miss most?
+p|value|你覺得朋友之間，需要「公平」嗎？還是有時候某一方多給一點是很自然的？|Do friends need things to be fair? Or is it natural for one side to give more at times?
+p|curious|你有沒有想過，如果我們現在才認識，我們還會成為朋友嗎？你覺得為什麼？|Have you wondered whether we would still become friends if we met today? Why or why not?
+fp|value|你覺得一個人要經歷什麼，才算真正長大？你覺得自己是在哪一刻長大的？|What does a person have to go through to truly grow up? When do you feel you grew up?
+fp|feel|你有沒有哪一次很想哭，卻忍住了？當時是因為什麼？現在想起來，你會怎麼對那時候的自己說話？|Was there a time you wanted to cry but held it in? Why? What would you say to yourself back then?
+fp|curious|如果可以問過去某一個時期的自己一個問題，你會問什麼？你猜他會怎麼回答？|If you could ask your past self one question, what would it be? How do you think they would answer?
+fp|memory|有沒有一個地方，你以前常去、後來不再去了，現在想起來覺得有點懷念？那裡有什麼故事？|Is there a place you used to go often but no longer do, and now feel nostalgic about? What story belongs to it?
+fp|dream|如果可以重新設計你的一週，你會增加什麼、拿掉什麼？這個設計說明你真正想要什麼？|If you could redesign your week, what would you add and remove? What does that design say about what you really want?
+fp|value|你願意為了某個人改變自己到什麼程度？有沒有哪一件事是你說什麼都不會改的？|How far would you change yourself for someone? Is there something you would never change?
+fp|feel|有沒有一件你很想感謝、卻覺得說出來會不好意思的事？這次可以試著說說看嗎？|Is there something you want to thank someone for but feel shy to say? Can you try saying it now?
+fp|daily|你這個星期做的哪一件事，是你覺得「這才像我自己」？它和你平常的日子差在哪裡？|What did you do this week that felt like the real you? How was it different from your usual days?
+fp|curious|你覺得「孤單」和「獨處」差在哪裡？最近的你，比較像哪一個？|What is the difference between feeling lonely and being alone? Which has felt more like you lately?
+fp|memory|想一次你很驕傲，卻沒有人知道的事。現在可以說給我們聽嗎？|Think of something you were proud of that nobody knew about. Can you tell us now?
+fp|dream|如果你可以對現在的自己說一句「你可以放下了」，那句話是針對哪一件事？|If you could tell yourself you are allowed to let go, what would it be about?
+fp|value|你有沒有一個價值觀，是在父母身上學來的，卻在某個時候開始懷疑它？後來你怎麼決定？|Is there a value you learned from your parents but later began to question? What did you decide?
+fp|feel|有沒有哪一刻，你突然發現自己已經變成大人（或老了一點）？那一刻你心裡是什麼感覺？|Was there a moment you suddenly realized you had become an adult, or a little older? How did it feel?
+fp|curious|你覺得最難說出口的三個字是什麼？不一定是「我愛你」。為什麼它特別難？|What do you think are the hardest words to say? Not necessarily "I love you." Why is that one so hard?
+fp|daily|你有沒有發現，自己在某種情境下會特別容易生氣或煩躁？你覺得那背後其實在擔心什麼？|Do you notice you get especially irritated in certain situations? What do you think you are really worried about underneath?
+fp|memory|回想一個你人生中很平凡、卻覺得特別幸福的畫面。為什麼是那一個？|Recall an ordinary scene from your life that felt especially happy. Why that one?
+fp|dream|如果有一個機會，可以讓你完全重新開始，只能帶走三樣東西，你會帶什麼？為什麼？|If you could start over completely and keep only three things, what would you take and why?
+fp|value|你覺得「陪伴」真正的意思是什麼？有時候做得不多，卻讓人覺得很溫暖，你怎麼看？|What does companionship really mean? Sometimes doing little feels very warm. What do you think?
+fp|feel|你最近一次覺得被人真正看見，是在什麼情況下？那種感覺是什麼？|When did you last feel truly seen by someone? What was that like?
+fp|curious|你覺得如果有一天我們都老了，最希望彼此怎麼記得今天這個晚上？|When we are all old, how would you most like us to remember this evening?
+fp|dream|你想為這個世界留下一件什麼樣的小事？不用偉大，只要是你的。|What small thing would you like to leave behind in the world? It does not need to be great, only yours.
+fp|value|如果今天必須做一個很難的選擇，你會先問自己哪一個問題？這個問題反映了你怎麼看人生？|If you had to make a hard choice today, what question would you ask yourself first? What does it say about how you see life?

@@ -1,0 +1,99 @@
+fp|daily|你有沒有一個每天都想做、卻老是被「正事」擠掉的小事？如果不再擠掉它，你的生活會有什麼不同？|Is there a small thing you want to do every day but always push aside for "real work"? How would life change if you stopped pushing it aside?
+fp|value|有些人把錢花在體驗，有些人把錢花在擁有。你現在比較偏向哪一邊？這幾年有改變嗎？|Some spend on experiences, others on possessions. Which side are you on now, and has it changed over the years?
+fp|curious|你有沒有一個一直想搞懂的事，例如某個領域或技能，卻一直沒有開始？你覺得第一步最難在哪？|Is there something you have long wanted to understand, a field or a skill, but never started? Where do you think the first step is hardest?
+fp|memory|回想一次你很緊張、結果卻比想像中順利的經驗。你當時是怎麼讓自己撐過去的？|Recall a time you were very nervous but it went better than expected. How did you get yourself through it?
+fp|feel|你覺得自己什麼時候最放鬆？是在做什麼、和誰在一起、或哪個地方？|When do you feel most relaxed? Doing what, with whom, or where?
+fp|daily|如果要為這個月的自己打一個分數，你會給幾分？哪一件事讓你加分，哪一件讓你扣分？|If you scored yourself this month, what would you give? What earned points and what cost you points?
+fp|curious|你覺得人是怎麼決定「這個東西值不值得買」的？你自己的判斷方法是什麼？|How do you think people decide whether something is worth buying? What is your own method?
+fp|dream|如果你可以挑一個技能在一個月內學到熟練，你會選什麼？學會之後你想拿它做什麼？|If you could master one skill in a month, what would you pick? What would you do with it afterward?
+fp|memory|有沒有一位老師或前輩，在你人生某個階段給了你很大的幫助？他做了什麼讓你記到現在？|Was there a teacher or mentor who helped you greatly at some stage of life? What did they do that you still remember?
+fp|feel|你有沒有發現自己在某些場合會特別在意別人怎麼看你？你知道為什麼嗎？|Do you notice you care a lot about what others think in certain settings? Do you know why?
+fp|value|你覺得「守時」「守信」「守禮」這三個，哪一個對你最重要？為什麼？|Which matters most to you: being punctual, keeping your word, or being polite? Why?
+fp|fun|如果你可以參加任何一個全世界的小型比賽，例如吃麵條比賽，你想挑戰哪一個？你有信心拿名次嗎？|If you could join any small contest, like a noodle-eating contest, which would you try? Are you confident of placing?
+fp|daily|你有沒有一個工作或做家事時的小技巧，覺得很多人不知道？可以教我們嗎？|Do you have a small trick for work or chores that many people do not know? Can you teach us?
+fp|curious|你覺得為什麼有些人說話特別容易讓人信服？你自己有沒有什麼說話的習慣？|Why do you think some people are especially convincing when they speak? Do you have any speaking habits yourself?
+fp|memory|你小時候有沒有一個很怕的東西，現在長大後已經不怕了？是什麼改變了你？|Was there something you feared as a child that no longer scares you? What changed you?
+fp|feel|你覺得你什麼時候最有自信？是因為準備充分、還是因為有人在你身旁？|When do you feel most confident? Because you are well prepared, or because someone is by your side?
+fp|value|你覺得家裡哪一種氣氛最重要：安靜、熱鬧、整潔，還是自由？為什麼？|Which atmosphere matters most at home: quiet, lively, tidy, or free? Why?
+fp|dream|如果可以在你喜歡的城市住一年，你會選哪裡？你想過什麼樣的生活？|If you could live a year in a city you like, where would it be? What kind of life would you live?
+fp|daily|你最近有沒有一次因為準備得不夠，覺得有點可惜？下次你會怎麼做？|Was there a recent time you felt it was a pity you had not prepared enough? What will you do next time?
+fp|curious|你覺得一個好的對話，需要具備什麼條件？你和誰最容易聊出這樣的對話？|What do you think a good conversation needs? Who do you most easily have one with?
+fp|memory|有沒有一次旅行，讓你覺得「這趟真的值得」？它的哪一個片段最難忘？|Was there a trip that made you feel it was truly worth it? Which moment is most unforgettable?
+fp|feel|你有沒有試過被一件小事惹得很生氣，事後才發現其實是別的事在煩你？|Have you ever been very angry over something small, then realized something else was bothering you?
+fp|value|你覺得做決定的時候，應該聽腦袋還是聽心裡的聲音？你最近一次是怎麼選的？|When deciding, should you listen to your head or your heart? How did you choose most recently?
+fp|fun|如果你可以替你的朋友圈設計一個專屬的暗號或儀式，你會設計什麼？|If you could design a secret signal or ritual for your friend group, what would it be?
+fp|daily|你一星期中最期待的是哪一個時段？有什麼事讓它特別？|Which part of the week do you look forward to most? What makes it special?
+fp|curious|你有沒有曾經因為一本書、一部電影或一段話，改變了某個想法？那個想法是什麼？|Has a book, movie, or quote ever changed one of your ideas? What was the idea?
+fp|dream|如果有人願意無條件支持你做一個計畫，你會提出什麼？你覺得最大的挑戰是什麼？|If someone would support any project of yours unconditionally, what would you propose? What would be the biggest challenge?
+fp|memory|你記得第一次獨自完成一件重要事情的感覺嗎？是什麼事？當時誰知道？|Do you remember how it felt to finish something important by yourself for the first time? What was it and who knew?
+fp|feel|你覺得被別人需要，和被別人照顧，哪一個比較讓你覺得溫暖？|Which feels warmer to you: being needed by others or being taken care of?
+fp|value|你覺得金錢、時間和健康，如果只能優先顧好一個，你會選哪一個？為什麼？|If you could only prioritize one of money, time, or health, which would you pick and why?
+fp|fun|如果有一個節目要拍你的一天，你覺得最有趣的畫面會是哪一段？節目名稱會是什麼？|If a show filmed your day, which scene would be most entertaining? What would the show be called?
+fp|daily|你怎麼判斷自己今天是不是真的需要休息？有什麼身體或心情的訊號？|How do you know you really need rest today? What signals do your body or mood give?
+fp|curious|你覺得世界上有哪一個職業，是大家都低估了它的辛苦？你為什麼這麼想？|Which profession do you think people underestimate the hardship of? Why?
+fp|memory|你記得哪一頓飯是你人生中特別重要的？是跟誰吃的？為什麼值得記住？|Which meal in your life do you remember as especially important? Who was it with and why does it stay with you?
+fp|feel|你有沒有一種特別能讓自己平靜下來的方式？它是怎麼被你發現的？|Do you have a special way to calm yourself? How did you discover it?
+fp|value|你覺得在一個團隊裡，「很會做事」和「很會相處」哪個更重要？你自己偏向哪一種？|In a team, which matters more: being good at the work or good with people? Which are you?
+fp|dream|你有沒有想過未來想住在什麼樣的房子或環境？它是什麼樣子？|Have you imagined what kind of home or place you want to live in someday? What does it look like?
+fp|daily|你最近有沒有收到別人的一個小幫助，讓你覺得「真的謝謝你」？|Did someone recently give you small help that made you think, thank you so much?
+fp|curious|你覺得「習慣」是怎麼形成的？你有沒有一個成功養成、讓你很得意的好習慣？|How do you think habits form? Is there a good habit you built that you are proud of?
+fp|fun|如果你可以選一種已經絕種的動物復活，只養一隻，你選什麼？你會怎麼照顧牠？|If you could bring one extinct animal back and keep just one, which would you choose? How would you care for it?
+fp|memory|你小時候有沒有一個很特別的遊戲方式，只有你和朋友才懂的規則？|Did you have a special way of playing as a child, with rules only you and your friends understood?
+fp|feel|有沒有哪一種場合，你雖然人在，卻覺得自己格格不入？你通常怎麼面對那種感覺？|Is there a setting where you are present but feel out of place? How do you usually deal with that feeling?
+fp|value|你覺得一個人要有多少錢才算「夠用」？這個數字和你的生活方式有關嗎？|How much money do you think is enough? Does that number depend on your lifestyle?
+fp|daily|你覺得哪一個日常用品，讓你的生活品質提升最多？|Which everyday item improves your quality of life the most?
+fp|curious|你覺得為什麼有些人天生就很樂觀？樂觀是可以練習的嗎？|Why do you think some people are naturally optimistic? Can optimism be practiced?
+fp|dream|如果你有一個可以每天寫日記的理由，你最想記錄什麼？你希望十年後的自己讀到時有什麼感覺？|If you had a reason to journal every day, what would you most want to record? How would you want to feel reading it in ten years?
+fp|memory|你記得哪一次搬家、換學校或換工作的經驗？剛開始的你是什麼樣子？|Do you remember a move, school change, or job change? What were you like at the start?
+fp|feel|你怎麼知道自己對一件事其實已經「夠了」？是什麼感覺告訴你的？|How do you know you have had enough of something? What feeling tells you?
+fp|value|你覺得「簡單的生活」是什麼樣子？你現在的生活離它有多遠？|What does a simple life look like to you? How far is your life from it now?
+fp|fun|如果你和朋友要一起上電視比賽，你會選哪一種？你們會是什麼角色？|If you and friends joined a TV competition, which kind would you choose and what roles would you each play?
+fp|daily|你有沒有一個讓你意外變成每天必備的小物件？它是怎麼進入你生活的？|Is there a small item that unexpectedly became a daily must-have? How did it enter your life?
+fp|curious|你覺得為什麼有些回憶特別清楚，有些卻完全想不起來？你自己最清楚的是哪一段？|Why do you think some memories are very clear and others vanish? Which one is clearest for you?
+fp|dream|如果你有機會為一個你在乎的主題發聲，你會選什麼主題？你會怎麼說？|If you had a chance to speak up about a cause you care about, which one? How would you say it?
+fp|memory|你記得小時候最期待的一個日子嗎？它現在對你還有同樣的意義嗎？|Do you remember the day you looked forward to most as a child? Does it still mean the same today?
+fp|feel|你有沒有一種情緒，是你最不擅長處理的？它通常在什麼時候出現？|Is there an emotion you handle worst? When does it usually show up?
+fp|value|你覺得陌生人之間的善意，哪一種最讓你感動？你自己有沒有給過別人？|Which kind of kindness between strangers moves you most? Have you given it to others?
+fp|fun|如果你要在街上擺一個小攤位，只擺一天，你會賣什麼或表演什麼？|If you set up a street stall for just one day, what would you sell or perform?
+fp|daily|你覺得你最近的生活節奏，比較快、剛剛好，還是太慢？你想怎麼調整？|Is your current pace of life fast, just right, or too slow? How would you adjust it?
+fp|curious|你覺得為什麼人們喜歡聽故事？你最近聽到最好的一個故事是什麼？|Why do you think people love stories? What is the best story you heard lately?
+fp|dream|如果你可以為一個還沒出生的人留下三個建議，你會寫什麼？|If you could leave three pieces of advice for someone yet to be born, what would you write?
+fp|memory|有沒有一次你原本不想去，後來卻很開心的聚會或活動？是什麼讓你改變？|Was there a gathering or event you did not want to attend but ended up enjoying? What changed?
+fp|feel|你有沒有過突然想念某個地方或某個時期的感覺？那個時期的什麼最讓你想念？|Have you suddenly missed a place or a period of your life? What about it do you miss most?
+fp|value|你覺得一個好的「習慣」和一個好的「選擇」，哪一個對人生影響更大？|Which affects life more: a good habit or a good choice?
+fp|daily|你有沒有一個可以快速讓你轉換心情的小動作？你是怎麼發現的？|Do you have a quick action that changes your mood? How did you find it?
+fp|curious|你覺得為什麼「第一印象」這麼難改變？你有沒有後來完全改觀的經驗？|Why do you think first impressions are so hard to change? Have you ever completely changed your view of someone?
+fp|dream|你覺得在人生的下一個十年裡，你最希望學會的一件事是什麼？|What do you most hope to learn in the next ten years of your life?
+fp|fun|如果你可以替你的同事或同學頒一個很有趣的獎，你會頒給誰？獎項叫什麼？|If you could give a funny award to a colleague or classmate, who would get it and what would it be called?
+fp|memory|你人生中有沒有一個「如果當時沒有……就不會有現在」的轉捩點？|Is there a turning point in your life where, if not for it, things would not be as they are now?
+fp|feel|有哪一次你覺得被信任，這件事讓你覺得特別有責任感？|When did you feel trusted in a way that made you feel especially responsible?
+fp|value|你覺得「禮貌」和「真誠」有沒有衝突的時候？你通常怎麼處理？|Can politeness and sincerity ever conflict? How do you usually handle it?
+fp|daily|你有沒有一個只有在特定季節才會做的小事？一想到就會期待？|Is there something you only do in a certain season that you look forward to?
+fp|curious|你覺得如果要在三天內學會一件事，最重要的是什麼？是方法、時間，還是動機？|If you had three days to learn something, what matters most: method, time, or motivation?
+fp|dream|如果你要寫一本書，你覺得會是關於什麼？第一頁會寫什麼？|If you wrote a book, what would it be about? What would the first page say?
+fp|memory|你記得什麼時候第一次覺得自己「不再是小孩了」？發生了什麼事？|Do you remember when you first felt you were no longer a child? What happened?
+fp|feel|你有沒有曾經因為做了一件對的事，卻讓自己有點孤單？|Have you ever done the right thing and felt a little lonely because of it?
+fp|value|你覺得「好好說再見」重要嗎？你有沒有一次好好道別的經驗？|Is saying goodbye properly important? Do you have a memory of a good goodbye?
+fp|fun|如果你只能用三個表情符號形容你的一星期，你會選哪三個？|If you could describe your week with only three emojis, which three?
+fp|daily|你覺得手機給你的生活帶來最大的好處和最大的麻煩，各是什麼？|What are the biggest benefit and biggest trouble your phone brings to your life?
+fp|curious|你覺得「運氣」是可以創造的嗎？你有沒有一件事是運氣和努力各佔一半的？|Do you think luck can be created? Is there something in your life that was half luck, half effort?
+fp|dream|如果你可以為你的社區或公司做一件改善的事，你想做什麼？|If you could make one improvement to your neighborhood or workplace, what would it be?
+fp|memory|你記得哪一次的失望，後來證明是一件好事嗎？|Do you remember a disappointment that later turned out to be a good thing?
+fp|feel|你覺得什麼樣的安靜，讓你覺得舒服？什麼樣的安靜，讓你覺得有點尷尬？|What kind of silence feels comfortable to you? What kind feels awkward?
+fp|value|你覺得「公平」和「善良」有時候會互相衝突嗎？你遇過這種情況嗎？|Can fairness and kindness conflict at times? Have you faced that?
+f|memory|你記得小時候和家人一起做過的一件小事，現在想起來特別溫暖？|Do you remember a small thing you did with family as a child that feels especially warm now?
+f|value|如果要選一項家裡的傳統一直延續下去，你會選哪一項？它代表了什麼？|If you could choose one family tradition to keep going, which would it be? What does it stand for?
+f|daily|你覺得我們家在一起的時候，哪一個時刻最輕鬆自在？|When does our family feel most relaxed and at ease together?
+f|curious|你想知道爸媽或長輩年輕時的哪一段故事？你想問什麼？|Which part of your parents' or elders' younger years do you want to know about? What would you ask?
+f|feel|有沒有哪一次，你覺得家人真的懂你？他們做了什麼？|Was there a time you felt your family truly understood you? What did they do?
+f|dream|如果全家人可以一起完成一件很大的事，你覺得會是什麼？|If our family could accomplish one big thing together, what would it be?
+f|fun|如果我們全家要拍一張很有創意的合照，你覺得要怎麼拍？|If our family took a very creative group photo, how would we do it?
+f|daily|在家人之間，有沒有哪一句話，是只有我們才懂的家庭用語？|Is there a phrase only our family understands?
+p|daily|我們上次見面之後，你有沒有發生什麼想和我分享的事？|Since we last met, has anything happened that you want to share with me?
+p|feel|在我們的友情裡，你覺得我們什麼時候最自在？是在做什麼的時候？|When do you feel most at ease in our friendship? What are we doing?
+p|value|你覺得朋友之間，「見面頻率」和「感情深度」有關嗎？你的想法是什麼？|Does how often friends meet relate to how deep the friendship is? What do you think?
+p|memory|我們之間有沒有一件很小、但你一直記得的事？|Is there a small thing between us that you have always remembered?
+p|curious|你覺得我們之間，有什麼是別人可能不知道的默契？|What unspoken understanding between us might others not know about?
+p|dream|如果我們一起創業或做一個計畫，你覺得會是什麼？各自負責什麼？|If we started a business or project together, what would it be and who would do what?
+p|fun|如果我們一起去一個陌生城市，只給三小時自由探索，你覺得我們會做什麼？|If we went to an unfamiliar city with only three hours to explore, what would we do?
+p|daily|你覺得我們一起做什麼事情的時候，最容易大笑？|What do we do together that makes us laugh most easily?

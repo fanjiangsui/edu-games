@@ -2,7 +2,7 @@
 const fs = require('fs');
 const TYPES = new Set(['daily','fun','feel','memory','dream','value','curious']);
 const SCENES = new Set(['f','p','fp']);
-const files = { 1:['L1a','L1b','L1c'], 2:['L2a','L2b','L2c'], 3:['L3a','L3b','L3c'] };
+const files = { 1:['L1a','L1b','L1c','L1d'], 2:['L2a','L2b','L2c','L2d','L2e'], 3:['L3a','L3b','L3c','L3d','L3e'] };
 const hash = s => { let h = 5381; for (const ch of s) h = ((h*33) ^ ch.codePointAt(0)) >>> 0; return h.toString(36); };
 const errors = [];
 const cards = [], seenZh = new Map(), seenId = new Map();
