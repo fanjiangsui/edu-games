@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>亂湊大會 · 親子搞笑卡</title>
+<meta name="description" content="抽三張不相干的卡，湊成一句話，看誰能讓大家笑出來。">
+<meta name="theme-color" content="#FFB02E" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1530" media="(prefers-color-scheme: dark)">
+<style>
+  :root {
+    --bg: #FFF4DC; --surface: #FFFFFF; --ink: #2A1F3D; --muted: #6A5B82; --line: #E8D8B0;
+    --who: #FF7A59; --where: #3DB5A6; --what: #7A6BFF; --on-color: #FFFFFF;
+    --accent: #FFB02E; --on-accent: #2A1F3D;
+    --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1A1530; --surface: #28204A; --ink: #F5F0FF; --muted: #B7ACD6; --line: #3D3366;
+      --who: #FF8E70; --where: #52CBBB; --what: #9A8EFF; --on-color: #1A1530;
+      --accent: #FFC24D; --on-accent: #1A1530;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.6; -webkit-text-size-adjust: 100%; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: .02em; }
+  .sub { margin: 4px 0 16px; color: var(--muted); font-size: 14px; }
+  .round { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+  .slot {
+    display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px;
+    background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 10px 12px 10px 14px;
+    margin-bottom: 10px; box-shadow: 0 4px 0 var(--ink);
+  }
+  .slot .tag { grid-column: 1 / -1; display: inline-block; justify-self: start; font-size: 12px; font-weight: 700; padding: 1px 10px; border-radius: 999px; color: var(--on-color); }
+  .slot[data-k=who] .tag { background: var(--who); }
+  .slot[data-k=where] .tag { background: var(--where); }
+  .slot[data-k=what] .tag { background: var(--what); }
+  .slot .txt { font-size: 22px; font-weight: 700; line-height: 1.35; }
+  .slot.pop .txt { animation: pop .35s cubic-bezier(.2,.9,.3,1.2); }
+  @keyframes pop { from { transform: translateY(8px) scale(.96); opacity: .3; } to { transform: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .slot.pop .txt { animation: none; } }
+  button { font: inherit; color: var(--ink); cursor: pointer; }
+  .swap { border: 2px solid var(--ink); background: var(--surface); border-radius: 12px; padding: 4px 10px; min-height: 44px; font-size: 14px; font-weight: 700; }
+  .swap:disabled { opacity: .4; cursor: default; }
+  .sentence { margin: 14px 0; padding: 14px 16px; border-radius: 16px; background: var(--accent); color: var(--on-accent); font-size: 20px; font-weight: 700; line-height: 1.5; border: 2px solid var(--ink); }
+  .sentence small { display: block; font-size: 13px; font-weight: 500; margin-top: 4px; opacity: .85; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .big { flex: 1 1 140px; min-height: 52px; border: 2px solid var(--ink); border-radius: 14px; background: var(--surface); font-weight: 700; font-size: 16px; box-shadow: 0 4px 0 var(--ink); }
+  .big.primary { background: var(--who); color: var(--on-color); }
+  .big:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
+  .timer { font-variant-numeric: tabular-nums; font-size: 28px; font-weight: 800; min-width: 3ch; text-align: center; }
+  .timer.low { color: var(--who); }
+  .panel { background: var(--surface); border: 2px solid var(--line); border-radius: 14px; padding: 10px 14px; margin-top: 14px; }
+  .panel summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+  .opt { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+  .opt input { width: 20px; height: 20px; }
+  ul.favs { margin: 8px 0 0; padding: 0; list-style: none; }
+  ul.favs li { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; padding: 6px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  ul.favs button { border: 1px solid var(--line); background: transparent; border-radius: 8px; padding: 2px 8px; min-height: 32px; color: var(--muted); }
+  .hint { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+  :focus-visible { outline: 3px solid var(--what); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>亂湊大會 <span aria-hidden="true">🎪</span></h1>
+  <p class="sub">抽三張不相干的卡，湊成一句話。誰能讓大家笑出來，誰就得分。</p>
+
+  <div class="round"><span id="roundLabel">第 1 回合</span><span id="deckInfo"></span></div>
+
+  <div class="slot" data-k="who"><span class="tag">誰</span><span class="txt" id="t-who"></span><button class="swap" data-k="who" aria-label="換一張「誰」">換一張</button></div>
+  <div class="slot" data-k="where"><span class="tag">在哪裡</span><span class="txt" id="t-where"></span><button class="swap" data-k="where" aria-label="換一張「在哪裡」">換一張</button></div>
+  <div class="slot" data-k="what"><span class="tag">做什麼</span><span class="txt" id="t-what"></span><button class="swap" data-k="what" aria-label="換一張「做什麼」">換一張</button></div>
+
+  <div class="sentence" id="sentence" aria-live="polite"></div>
+
+  <div class="row">
+    <button class="big primary" id="next">下一回合 ▶</button>
+    <button class="big" id="fav" aria-pressed="false">☆ 收藏</button>
+  </div>
+  <div class="row" id="scoreRow">
+    <button class="big" id="laugh">😂 好笑！ +1</button>
+    <div class="big" style="display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:none"><span>笑聲</span><span class="timer" id="score">0</span></div>
+  </div>
+  <div class="row" id="timerRow">
+    <button class="big" id="timerBtn">⏱ 開始 30 秒</button>
+    <div class="big" style="display:flex;align-items:center;justify-content:center;box-shadow:none"><span class="timer" id="timer">30</span></div>
+  </div>
+  <p class="hint">玩法：大家輪流用抽到的三張卡說一句話或演一小段，其他人覺得好笑就按「好笑」。不想接的卡每疊可換一張。</p>
+
+  <details class="panel">
+    <summary>設定</summary>
+    <label class="opt"><input type="checkbox" id="optScore" checked> 顯示笑聲計分</label>
+    <label class="opt"><input type="checkbox" id="optTimer" checked> 顯示 30 秒計時</label>
+    <button class="swap" id="resetScore">笑聲歸零</button>
+  </details>
+
+  <details class="panel" id="favPanel">
+    <summary>我的收藏（<span id="favCount">0</span>）</summary>
+    <ul class="favs" id="favList"></ul>
+    <p class="hint" id="favEmpty">還沒有收藏。遇到特別好笑的組合，按「☆ 收藏」存起來。</p>
+  </details>
+</div>
+<script src="assets/cards.js"></script>
+<script>
+(() => {
+  const D = window.MASHUP, KS = ['who','where','what'];
+  const $ = s => document.querySelector(s);
+  const KEY = 'mashup:v1';
+  let store = { favs: [], score: 0, optScore: true, optTimer: true };
+  try { const v = JSON.parse(localStorage.getItem(KEY) || '{}'); store = Object.assign(store, v); if (!Array.isArray(store.favs)) store.favs = []; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const decks = {}; KS.forEach(k => decks[k] = []);
+  const draw = k => { if (!decks[k].length) decks[k] = shuffle(D[k].map((_, i) => i)); return decks[k].pop(); };
+
+  let round = 1, cur = {}, swapped = {};
+  const sentenceOf = c => D.who[c.who] + D.where[c.where] + D.what[c.what];
+  const key = c => c.who + '-' + c.where + '-' + c.what;
+
+  function show(animate) {
+    KS.forEach(k => {
+      const el = $('#t-' + k); el.textContent = D[k][cur[k]];
+      const slot = el.parentElement; slot.classList.remove('pop'); if (animate) { void slot.offsetWidth; slot.classList.add('pop'); }
+      document.querySelector('.swap[data-k=' + k + ']').disabled = !!swapped[k];
+    });
+    $('#sentence').innerHTML = '';
+    const s = document.createElement('span'); s.textContent = sentenceOf(cur) + '。';
+    const sm = document.createElement('small'); sm.textContent = '用這句話說一個故事，或直接演出來！';
+    $('#sentence').append(s, sm);
+    $('#roundLabel').textContent = '第 ' + round + ' 回合';
+    updateFav();
+  }
+  function nextRound() {
+    stopTimer(); round++; swapped = {};
+    KS.forEach(k => cur[k] = draw(k));
+    show(true);
+  }
+  document.querySelectorAll('.swap[data-k]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.k; if (swapped[k]) return;
+    let n = draw(k); if (n === cur[k]) n = draw(k);
+    cur[k] = n; swapped[k] = true; show(true);
+  }));
+  $('#next').addEventListener('click', nextRound);
+
+  // 收藏
+  const isFav = () => store.favs.some(f => key(f) === key(cur));
+  function updateFav() {
+    const on = isFav(); const b = $('#fav');
+    b.textContent = on ? '★ 已收藏' : '☆ 收藏'; b.setAttribute('aria-pressed', String(on));
+    renderFavs();
+  }
+  $('#fav').addEventListener('click', () => {
+    if (isFav()) store.favs = store.favs.filter(f => key(f) !== key(cur));
+    else store.favs.unshift({ who: cur.who, where: cur.where, what: cur.what });
+    store.favs = store.favs.slice(0, 100); save(); updateFav();
+  });
+  function renderFavs() {
+    const ul = $('#favList'); ul.innerHTML = '';
+    store.favs.forEach(f => {
+      if (D.who[f.who] == null || D.where[f.where] == null || D.what[f.what] == null) return;
+      const li = document.createElement('li'); const sp = document.createElement('span'); sp.textContent = sentenceOf(f) + '。';
+      const rm = document.createElement('button'); rm.textContent = '移除'; rm.setAttribute('aria-label', '移除收藏：' + sentenceOf(f));
+      rm.addEventListener('click', () => { store.favs = store.favs.filter(x => key(x) !== key(f)); save(); updateFav(); });
+      li.append(sp, rm); ul.appendChild(li);
+    });
+    $('#favCount').textContent = ul.children.length;
+    $('#favEmpty').style.display = ul.children.length ? 'none' : '';
+  }
+
+  // 笑聲計分
+  const renderScore = () => { $('#score').textContent = store.score; };
+  $('#laugh').addEventListener('click', () => { store.score++; save(); renderScore(); });
+  $('#resetScore').addEventListener('click', () => { store.score = 0; save(); renderScore(); });
+
+  // 計時
+  let tm = null, left = 30;
+  function stopTimer() { clearInterval(tm); tm = null; left = 30; $('#timer').textContent = left; $('#timer').classList.remove('low'); $('#timerBtn').textContent = '⏱ 開始 30 秒'; }
+  $('#timerBtn').addEventListener('click', () => {
+    if (tm) { stopTimer(); return; }
+    $('#timerBtn').textContent = '■ 停止';
+    tm = setInterval(() => {
+      left--; $('#timer').textContent = left; $('#timer').classList.toggle('low', left <= 5);
+      if (left <= 0) { clearInterval(tm); tm = null; $('#timerBtn').textContent = '時間到！再來一次'; left = 30; try { navigator.vibrate && navigator.vibrate(200); } catch (e) {} }
+    }, 1000);
+  });
+
+  // 設定
+  function applyOpts() {
+    $('#scoreRow').style.display = store.optScore ? '' : 'none';
+    $('#timerRow').style.display = store.optTimer ? '' : 'none';
+    $('#optScore').checked = store.optScore; $('#optTimer').checked = store.optTimer;
+  }
+  $('#optScore').addEventListener('change', e => { store.optScore = e.target.checked; save(); applyOpts(); });
+  $('#optTimer').addEventListener('change', e => { store.optTimer = e.target.checked; if (!store.optTimer) stopTimer(); save(); applyOpts(); });
+
+  $('#deckInfo').textContent = D.who.length + '×' + D.where.length + '×' + D.what.length + ' 種組合';
+  KS.forEach(k => cur[k] = draw(k));
+  applyOpts(); renderScore(); show(false);
+})();
+</script>
+</body>
+</html>
