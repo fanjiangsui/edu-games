@@ -8,6 +8,7 @@
 | 話匣子 | `games/talkbox/` | 中英雙語聊天卡 1,063 題＋30 張挑戰卡，可安裝成 PWA 離線用（題庫改 `parts/*.txt`，見該資料夾 README） |
 | 西瓜飛鏢 | `games/watermelon-darts/` | 瞄準旋轉的西瓜，避開舊物品，三關挑戰（單檔 Canvas 遊戲） |
 | 十萬個為什麼 | `games/why-game/` | 生活化「為什麼」四選一問答，1,500 題（孩子題 793、大人題 707，8 個分類各約 187 題），答完看有趣解釋；題庫改 `parts/*.txt` 後跑 `node build_questions.js`（會檢查格式與選項長度偏差）。題目由 AI 協助產生，未逐題校對，試玩中 |
+| 頭頂猜猜樂 | `games/heads-up/` | 手機舉到額頭上，大家比手畫腳給提示，60／90 秒內猜越多越好；6 類 390 題（簡單／挑戰），往下翻＝猜對、往上翻＝跳過，也可點螢幕；題庫改 `assets/words.js` 後跑 `node check_words.js` |
 
 ## 結構
 
