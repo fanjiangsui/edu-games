@@ -1,5 +1,5 @@
 /* 由 build_all.py 產生，請勿手改 */
-const VERSION = "edu-games-1b6443c184";
+const VERSION = "edu-games-c53471aa78";
 const PRECACHE = [
   "./",
   "chinese-idiom/",
@@ -16,9 +16,6 @@ const PRECACHE = [
   "icons/icon-512.png",
   "index.html",
   "manifest.json",
-  "mashup/",
-  "mashup/assets/cards.js",
-  "mashup/index.html",
   "mental-models/",
   "mental-models/favicon.svg",
   "mental-models/index.html",
