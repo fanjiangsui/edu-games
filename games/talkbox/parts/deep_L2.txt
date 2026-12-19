@@ -1,0 +1,36 @@
+fp|q|如果一個決定讓你賺到很多，但讓朋友吃了一點虧，你會怎麼做？|If a decision benefits you a lot but costs a friend a little, what would you do?
+fp|q|現在的你，「成功」和「快樂」是朝同一個方向，還是互相拉扯？|Right now, are success and happiness pulling in the same direction or against each other?
+fp|q|你願意為了自己想做的事，讓身邊的人失望到什麼程度？|How much would you let the people around you down in order to do what you want?
+p|q|有哪一件事，你很在意別人怎麼看，但你覺得自己其實不該那麼在意？|What do you care too much about others' opinions on, though you feel you should not?
+fp|q|你怎麼分辨一個建議是真的為你好，還是想控制你？|How do you tell whether advice is truly for your good or an attempt to control you?
+fp|q|如果必須在「會被誤解的實話」和「會被喜歡的謊話」之間選一個，你傾向哪一個？|If you had to choose between a truth that gets misunderstood and a lie that gets you liked, which way do you lean?
+fp|q|有沒有一個原則，是你吃過虧才學會的？|Is there a principle you only learned the hard way?
+p|q|你覺得「努力」有沒有可能是一種逃避？|Can working hard sometimes be a way of escaping something?
+fp|q|你覺得什麼時候「忍耐」是美德，什麼時候是在傷害自己？|When is patience a virtue, and when is it hurting yourself?
+fp|q|有什麼事是「再貴都值得」，什麼事是「再便宜也不要」？|What is worth any price to you, and what would you refuse even if it were free?
+fp|q|長輩給你的價值觀裡，哪一個你完全認同，哪一個你正在修改？|Of the values your elders gave you, which do you fully hold, and which are you revising?
+fp|q|你最佩服的人，有哪一件事是他「不做」的？|Think of someone you admire. What do they refuse to do?
+p|q|如果你的時間只能分給三件事，你會留下哪三件？你現在有照著做嗎？|If your time could only go to three things, which three? Are you living that way now?
+p|q|你覺得「合理的自私」存在嗎？界線在哪裡？|Is there such a thing as reasonable selfishness? Where is the line?
+fp|q|你上一次沒說實話，是為什麼？現在回頭看，你覺得對嗎？|When did you last not tell the truth, and why? Looking back, was it right?
+p|q|你有沒有討厭過某一種人，後來發現自己也有類似的地方？|Have you disliked a type of person, then realized you share something with them?
+p|q|如果可以重新定義「成功」，你會怎麼寫？|If you could redefine success, how would you write it?
+fp|q|你覺得原諒一個人，一定要等對方先道歉嗎？|Do you think you have to wait for an apology before forgiving someone?
+p|q|有哪一個「大家都說對」的觀念，你其實不太同意？|What widely accepted idea do you quietly disagree with?
+p|q|冒險追夢和守住穩定，你現在比較靠近哪一邊？這是你自己選的嗎？|Are you closer to chasing a dream or holding on to stability right now? Did you choose that?
+fp|q|你覺得錢讓人更自由，還是更被綁住？|Does money make people freer, or more tied down?
+p|q|對你來說，「忠誠」和「誠實」衝突的時候，哪一個先？|When loyalty and honesty collide, which comes first for you?
+f|q|如果你發現最好的朋友作弊，你會怎麼做？|If you found out your best friend was cheating, what would you do?
+f|q|如果說真話會讓朋友難過，你會怎麼說？|If telling the truth would hurt a friend, how would you say it?
+f|q|你覺得「公平」是大家拿到一樣多，還是各自拿到自己需要的？|Is fairness everyone getting the same, or everyone getting what they need?
+f|q|你覺得有哪一條家裡的規矩很合理？哪一條你覺得可以再討論？|Which house rule makes sense to you, and which one could we talk about again?
+fp|q|如果可以選：大家都喜歡你，或有一個人真正懂你，你選哪一個？|Would you rather have everyone like you, or have one person truly understand you?
+fp|q|你覺得為什麼有些規矩，明知不方便，我們還是會遵守？|Why do we follow some rules even when they are inconvenient?
+fp|vote|善意的謊言，有時候比實話更好。|A white lie can be better than the truth.
+fp|vote|一個人的人品，比能力更重要。|A person's character matters more than their ability.
+fp|vote|為了朋友，有時候可以破壞一點規則。|For a friend, it is sometimes okay to bend a rule.
+p|vote|看別人在社群上的生活，會讓我對自己的生活更不滿意。|Seeing other people's lives on social media makes me less happy with mine.
+p|vote|錢到了一定程度之後，就不會讓人更快樂了。|Beyond a certain point, more money does not make people happier.
+fp|vote|「我只是說實話」，不能當作傷人的理由。|"I'm just being honest" is no excuse for hurting someone.
+f|vote|零用錢應該用做家事來換。|Allowance should be earned by doing chores.
+fp|vote|從小被管得很嚴，長大比較容易成功。|Strict parenting helps you succeed later in life.

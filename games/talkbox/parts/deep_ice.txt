@@ -1,0 +1,18 @@
+fp|大家同時用手指比 1 到 5，代表你現在的電量（5 是滿格）。數到三，一起亮出來。|Everyone hold up 1 to 5 fingers for your energy level right now (5 is full). On three, show them together.
+fp|每個人用一個詞形容此刻的心情，說完後，其他人猜猜原因。|Describe your mood right now in one word. Then everyone else guesses why.
+fp|輪流說出今天的一個「高點」和一個「低點」。|Take turns sharing one high and one low from your day.
+fp|閉上眼睛十秒，睜開後說出剛剛腦中浮現的第一個畫面。|Close your eyes for ten seconds. When you open them, describe the first image that came to mind.
+fp|每個人用一句話介紹自己，但不能提到職業、學校或年紀。|Introduce yourself in one sentence, without mentioning your job, school, or age.
+fp|大家同時指向你覺得「最會讓人放鬆」的人，被指最多的人說說他的祕訣。|Everyone point at the person who is best at helping others relax. Whoever gets the most points shares their secret.
+f|誰最近一次大笑，是因為這個房間裡的人？說說發生了什麼事。|Who last laughed out loud because of someone in this room? Tell the story.
+fp|輪流說一件你最近「想要」的東西，可以是物品、時間，或一句話。|Take turns saying one thing you want lately. It can be an object, some time, or a sentence.
+fp|每個人說一個你今天學到、或注意到的小細節。|Each person shares one small detail you learned or noticed today.
+fp|用一個動作代表你今天的狀態，大家一起猜。|Make a gesture that shows how your day has been. Everyone guesses.
+p|兩兩一組，用三十秒找出你們最奇怪的共同點。|In pairs, find the weirdest thing you have in common in thirty seconds.
+fp|輪流說出最近常對自己說的一句話。|Take turns sharing a sentence you often say to yourself lately.
+fp|大家一起決定一個今晚的「暗號」，聽到的時候，所有人都要做一個小動作。|Agree on a secret signal for tonight. Whenever someone says it, everyone does a small gesture.
+fp|每個人說一件你「還不太會，但很想學」的事。|Each person names something you are not good at yet but want to learn.
+fp|看著右手邊的人，說出你最近注意到他的一個優點。|Look at the person on your right and share one strength you have noticed in them lately.
+f|每個人說說：今天有沒有誰讓你覺得被照顧到？|Each person: was there someone today who made you feel looked after?
+fp|同時說出你現在最想吃的東西，看看有沒有人跟你一樣。|On three, everyone says the food they want most right now. See who matches.
+fp|輪流用英文說一句話：「Today I feel ___ because ___.」|Take turns finishing this sentence: "Today I feel ___ because ___."

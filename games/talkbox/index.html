@@ -30,6 +30,7 @@
     --on-butter: #1B2340;
     --chip-on: #1B2340;
     --on-chip: #FFFFFF;
+    --deep: #1B2340;
     /* system fonts only, so the app works fully offline */
     --font-zh: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
     --font-en: ui-rounded, "SF Pro Rounded", "Nunito", "Avenir Next Rounded", "Avenir Next", "Segoe UI", system-ui, sans-serif;
@@ -37,12 +38,12 @@
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #141830; --surface: #1F2547; --ink: #F1F2FA; --muted: #A5ACCD; --line: #343C68;
-      --red: #FF6B5E; --on-red: #1B2340; --chip-on: #FFD45C; --on-chip: #1B2340;
+      --red: #FF6B5E; --on-red: #1B2340; --chip-on: #FFD45C; --on-chip: #1B2340; --deep: #343C68;
     }
   }
   :root[data-theme="dark"] {
     --bg: #141830; --surface: #1F2547; --ink: #F1F2FA; --muted: #A5ACCD; --line: #343C68;
-    --red: #FF6B5E; --on-red: #1B2340; --chip-on: #FFD45C; --on-chip: #1B2340;
+    --red: #FF6B5E; --on-red: #1B2340; --chip-on: #FFD45C; --on-chip: #1B2340; --deep: #343C68;
   }
   html { scroll-padding-top: env(safe-area-inset-top, 0px); }
   *, *::before, *::after { box-sizing: border-box; }
@@ -126,6 +127,84 @@
   .empty { color: var(--muted); font-size: 14px; margin: 0; }
   .foot { margin-top: 28px; color: var(--muted); font-size: 12px; text-align: center; }
 
+  /* tabs */
+  .tabs { display: flex; gap: 8px; margin: 0 0 16px; }
+  .tab {
+    flex: 1; font: inherit; font-size: 15px; font-weight: 700; min-height: 46px; cursor: pointer;
+    color: var(--ink); background: transparent; border: 2px solid var(--ink); border-radius: 14px;
+  }
+  .tab[aria-selected="true"] { background: var(--ink); color: var(--surface); }
+
+  /* deep conversation mode */
+  .d-title { margin: 4px 0 4px; font-size: 22px; }
+  .d-lead { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+  .d-sub { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+  .d-input {
+    font: inherit; font-size: 16px; color: var(--ink); background: var(--bg);
+    border: 2px solid var(--line); border-radius: 12px; padding: 8px 12px; min-height: 44px; width: 100%;
+  }
+  textarea.d-input { min-height: 88px; resize: vertical; }
+  .d-actions { display: grid; gap: 10px; margin-top: 16px; }
+  .d-error { color: var(--red); font-size: 14px; margin: 8px 0 0; min-height: 1.4em; }
+  .sr-only { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  .d-open { background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; padding: 20px; box-shadow: 0 6px 0 var(--ink); }
+  .d-open h2 { margin: 0 0 4px; font-size: 20px; }
+  .d-open p { margin: 0 0 12px; }
+  .d-open .zh-p { font-size: 18px; font-weight: 500; line-height: 1.75; }
+  .d-open .en-p { font-family: var(--font-en); font-size: 15px; color: var(--muted); }
+  .d-open .lead { color: var(--muted); font-size: 14px; }
+  .d-rules { margin: 0 0 14px; padding-left: 20px; }
+  .d-rules li { margin: 0 0 8px; }
+  .d-rules .en-p { margin: 0; }
+  .d-safety { white-space: pre-line; font-size: 13px; color: var(--muted); border-top: 2px solid var(--line); padding-top: 12px; margin: 14px 0 0 !important; }
+
+  .steps { display: flex; gap: 6px; margin: 0 0 14px; }
+  .step {
+    flex: 1; min-width: 0; font: inherit; font-size: 13px; color: var(--muted); background: transparent;
+    border: 2px solid var(--line); border-radius: 12px; padding: 6px 2px; min-height: 52px; cursor: pointer;
+    text-align: center; line-height: 1.3;
+  }
+  .step b { display: block; font-size: 12px; letter-spacing: 1px; font-weight: 700; }
+  .step.done { color: var(--ink); }
+  .step.on { background: var(--butter); color: var(--on-butter); border-color: var(--ink); font-weight: 700; }
+
+  .turn {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 14px;
+    padding: 10px 14px; background: var(--surface); border: 2px solid var(--line); border-radius: 14px;
+  }
+  .turn .who { font-size: 18px; font-weight: 700; overflow-wrap: anywhere; }
+  .turn .meta { font-size: 13px; color: var(--muted); }
+  .turn .right { text-align: right; flex: none; }
+
+  .card.deep .stripe { background: var(--deep); }
+  .card.deep.prop .stripe { background: var(--butter); }
+  .card.deep .body { min-height: 190px; }
+  .d-note { white-space: pre-line; font-size: 14px; color: var(--muted); border-left: 4px solid var(--butter); padding: 2px 0 2px 10px; margin: 0; }
+  .d-inline { display: grid; gap: 10px; }
+  .picks { display: flex; flex-wrap: wrap; gap: 6px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .btn-row .tool { flex: 1 1 auto; text-align: center; }
+  .tool.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); font-weight: 700; }
+  .tool[disabled] { opacity: .45; cursor: default; }
+  .draw[disabled] { opacity: .45; cursor: default; box-shadow: none; }
+
+  .helper { margin: 12px 0 0; background: var(--surface); border: 2px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .helper:empty { display: none; }
+  .h-label { font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+  .h-zh { font-size: 18px; font-weight: 700; margin: 0; }
+  .h-en { font-family: var(--font-en); font-size: 15px; color: var(--muted); margin: 2px 0 0; }
+  .big-num { font-family: var(--font-en); font-weight: 600; font-size: 56px; line-height: 1.1; text-align: center; margin: 2px 0 8px; }
+  .big-num.small { font-size: 28px; }
+  .bar { height: 10px; border-radius: 999px; background: var(--line); overflow: hidden; }
+  .bar > i { display: block; height: 100%; width: 100%; background: var(--red); transform-origin: left center; transition: transform .25s linear; }
+  .helper .btn-row { margin-top: 10px; }
+
+  .d-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+  .d-list li { background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 10px 12px; overflow-wrap: anywhere; }
+  .d-list .src { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .d-sect { font-size: 15px; margin: 18px 0 8px; }
+
   :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) { .card.pop { animation: none; } .draw:active { transform: none; } }
   @media (max-width: 420px) { .row { grid-template-columns: 1fr; gap: 2px; } .row > span { padding-top: 0; } }
@@ -141,6 +220,12 @@
     <button class="install hidden" id="install">安裝到手機</button>
   </div>
 
+  <nav class="tabs" role="tablist" aria-label="模式">
+    <button class="tab" role="tab" id="tab-quick" aria-selected="true" aria-controls="quick">快速抽卡</button>
+    <button class="tab" role="tab" id="tab-deep" aria-selected="false" aria-controls="deep">深度對話</button>
+  </nav>
+
+  <section id="quick" aria-labelledby="tab-quick">
   <div class="stage">
     <div class="card" id="card" aria-live="polite">
       <div class="stripe"><div class="badge" id="badge"></div></div>
@@ -173,6 +258,9 @@
     <p class="note" style="margin:0" id="mode-tip"></p>
   </div>
 
+  </section>
+  <section id="deep" class="hidden" aria-labelledby="tab-deep"></section>
+
   <h2>收藏的題目</h2>
   <ul class="favs" id="favs"></ul>
 
@@ -180,6 +268,7 @@
 </div>
 
 <script src="questions.js"></script>
+<script src="deep-data.js"></script>
 <script>
 const DATA = window.TB_DATA;
 const LEVELS = {1:'暖身', 2:'聊聊', 3:'走心'};
@@ -187,7 +276,8 @@ const TYPES = {daily:'日常', fun:'想像趣味', feel:'心情', memory:'回憶
 
 const CARDS = DATA.cards;
 const CHALS = DATA.challenges.map(c => ({ ...c, level:0, scenes:'fp', type:'challenge', challenge:true }));
-const BYID = Object.fromEntries([...CARDS, ...CHALS].map(c => [c.id, c]));
+const DEEP_CARDS = (window.TB_DEEP && window.TB_DEEP.cards) || [];
+const BYID = Object.fromEntries([...CARDS, ...CHALS, ...DEEP_CARDS].map(c => [c.id, c]));
 
 const DEFAULTS = { mode:'chat', scene:'all', level:0, type:'all', lang:'both', challenge:true, wake:false };
 const s = { ...DEFAULTS, deck:[], chalDeck:[], current:null, revealed:false, favs:[] };
@@ -245,6 +335,7 @@ function render(state, animate){
 
   const mk = (cls, html) => { const p = document.createElement('span'); p.className = 'pill ' + cls; if (html) p.innerHTML = html; badge.appendChild(p); return p; };
   if (c.challenge){ mk('butter').textContent = '挑戰卡'; }
+  else if (c.deep){ mk('').textContent = c.level ? '★'.repeat(c.level) : '破冰'; mk('butter').textContent = '深度對話'; }
   else {
     const lv = mk('', '<span class="dots">' + [1,2,3].map(n => `<i class="${n<=c.level?'on':''}"></i>`).join('') + '</span>');
     lv.appendChild(document.createTextNode(LEVELS[c.level]));
@@ -277,7 +368,7 @@ function renderFavs(){
     const open = document.createElement('button'); open.className = 'open';
     open.innerHTML = '<span></span><span class="f-en"></span>';
     open.children[0].textContent = c.zh; open.children[1].textContent = c.en;
-    open.addEventListener('click', () => { s.current = c; s.revealed = false; render('', true); window.scrollTo({ top:0, behavior:'smooth' }); });
+    open.addEventListener('click', () => { window.TB_showTab && window.TB_showTab('quick'); s.current = c; s.revealed = false; render('', true); window.scrollTo({ top:0, behavior:'smooth' }); });
     const rm = document.createElement('button'); rm.className = 'rm'; rm.textContent = '移除';
     rm.addEventListener('click', () => { s.favs = s.favs.filter(x => x !== id); saveFavs(); renderFavs(); if (s.current && s.current.id === id) render(''); });
     li.append(open, rm); ul.appendChild(li);
@@ -329,32 +420,17 @@ if ('wakeLock' in navigator){
 
 $('#draw').addEventListener('click', draw);
 $('#reveal').addEventListener('click', () => { s.revealed = true; render(''); });
-// 朗讀：iOS Safari 的語音清單載入較慢，且 cancel() 後立刻 speak() 會被吃掉，所以明確挑英文語音並稍微延遲
-let enVoice = null;
-function pickEnVoice() {
-  const vs = speechSynthesis.getVoices();
-  enVoice = vs.find(v => v.lang === 'en-US') || vs.find(v => /^en[-_]/i.test(v.lang)) || null;
-}
-if ('speechSynthesis' in window) {
-  pickEnVoice();
-  speechSynthesis.onvoiceschanged = pickEnVoice;
-}
 $('#say').addEventListener('click', () => {
   if (!s.current || !('speechSynthesis' in window)) return;
-  if (!enVoice) pickEnVoice();
-  const u = new SpeechSynthesisUtterance(s.current.en);
-  u.lang = 'en-US'; u.rate = 0.9;
-  if (enVoice) u.voice = enVoice;
-  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
-  if (speechSynthesis.paused) speechSynthesis.resume();
-  setTimeout(() => speechSynthesis.speak(u), 60);
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(s.current.en); u.lang = 'en-US'; u.rate = 0.9; speechSynthesis.speak(u);
 });
 $('#fav').addEventListener('click', () => {
   const c = s.current; if (!c) return;
   s.favs = s.favs.includes(c.id) ? s.favs.filter(x => x !== c.id) : [...s.favs, c.id];
   saveFavs(); renderFavs(); render('');
 });
-document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' && !e.target.closest('input')) draw(); });
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' && !e.target.closest('input, textarea') && !$('#quick').classList.contains('hidden')) draw(); });
 
 /* install prompt (Android / desktop Chrome). iOS: Share > Add to Home Screen. */
 let deferred = null;
@@ -372,8 +448,9 @@ if ('serviceWorker' in navigator){
   });
 }
 
-$('#sub').textContent = `${CARDS.length} 題中英聊天卡，親子、朋友聚會、練英文都能用。`;
+$('#sub').textContent = `${CARDS.length} 題快速抽卡，加上 ${DEEP_CARDS.length} 題深度對話。親子、朋友聚會、練英文都能用。`;
 modeTip(); rebuildDeck(); render(''); renderFavs();
 </script>
+<script src="deep-app.js"></script>
 </body>
 </html>

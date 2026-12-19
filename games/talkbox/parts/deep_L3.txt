@@ -1,0 +1,35 @@
+fp|q|最近一次你假裝沒事、其實有事，是什麼情況？|When did you last pretend you were fine when you were not?
+fp|q|你最怕別人怎麼看你？這個擔心是從哪裡來的？|What do you fear most about how others see you? Where does that worry come from?
+fp|q|你有沒有為了不讓人失望，答應過自己其實不想做的事？|Have you ever agreed to something you did not want to do, just to avoid letting someone down?
+fp|q|有沒有一句別人對你說過的話，一直留在你心裡？|Is there something someone once said to you that has stayed with you ever since?
+fp|q|你現在最需要聽到的一句話是什麼？|What is the one sentence you most need to hear right now?
+p|q|你最希望被誰理解？你希望他理解你的什麼？|Who do you most want to be understood by, and what do you want them to understand?
+p|q|有沒有一段關係，你想修補，卻不知道怎麼開口？|Is there a relationship you want to repair but do not know how to start?
+fp|q|你最難開口求助的事是什麼？為什麼？|What is hardest for you to ask for help with, and why?
+p|q|你有沒有哪個階段，覺得自己被丟在後面？那時你是怎麼撐過去的？|Was there a time you felt left behind? How did you get through it?
+p|q|你身上有哪一個部分很像你的家人，是你不想要、卻甩不掉的？|What part of you resembles your family that you did not want but cannot shake?
+fp|q|你上一次很想哭，是因為什麼？|What last made you want to cry?
+p|q|你對自己最不滿意的一件事是什麼？如果是好朋友有同樣的事，你會怎麼對他說？|What do you dislike most about yourself? If a close friend had the same thing, what would you say to them?
+fp|q|有沒有一個決定，你到現在還在懷疑到底對不對？|Is there a decision you still wonder whether you got right?
+fp|q|你有沒有什麼時候很想被抱一下，卻沒有說出口？|Was there a time you wanted a hug but did not say so?
+p|q|你有沒有因為太想證明自己，而忽略了身邊的人？|Have you ever been so eager to prove yourself that you neglected people around you?
+fp|q|你最感謝誰，卻從來沒有好好說過？|Who are you most grateful to but have never properly thanked?
+p|q|有沒有一句話，你曾經對別人說過，到現在還後悔？|Is there something you once said to someone that you still regret?
+fp|q|你最怕失去的是什麼？|What are you most afraid of losing?
+fp|q|如果你現在的情緒變成一個人坐在你對面，它最想對你說什麼？|If your current mood sat across from you as a person, what would it say?
+fp|q|你覺得自己的哪一個部分，最需要多一點溫柔？|Which part of you needs a little more gentleness?
+p|q|「看起來很好」和「真的很好」，你現在的差距有多大？|How wide is the gap between looking fine and being fine for you right now?
+fp|q|你有沒有羨慕過某個人到有點難受？你羨慕的其實是什麼？|Have you ever envied someone so much it hurt? What did you really envy?
+p|q|你上一次真正放下一件事，是什麼讓你放下的？|When did you last truly let something go? What made it possible?
+fp|q|你有沒有一件很想說、但一直找不到時機的話？|Is there something you have wanted to say but never found the moment?
+f|q|你什麼時候會覺得「沒有人懂我」？你希望我們怎麼做？|When do you feel that nobody understands you? What would you like us to do?
+f|q|如果可以對爸爸媽媽說「其實我希望你……」，你會怎麼接下去？|If you could say "Actually, I wish you would..." to your parents, how would you finish?
+f|q|有沒有一件事你有點擔心，但還沒說？我們會先聽你說完，不急著給意見。|Is there something you are a little worried about but have not said? We will listen first, with no rush to advise.
+f|q|你覺得自己什麼時候最勇敢？什麼時候其實很害怕？|When do you feel most brave? When are you actually scared?
+f|q|爸爸媽媽做過哪一件事，讓你覺得「他們真的懂我」？|What did your parents do that made you feel they truly understood you?
+f|q|你有沒有因為怕我們失望，而沒說真話？|Have you ever not told us the truth because you were afraid of disappointing us?
+fp|vote|說出「我需要幫忙」，比假裝沒事更需要勇氣。|Saying "I need help" takes more courage than pretending to be fine.
+fp|vote|一個人難過的時候，最好給他空間，而不是一直問。|When someone is sad, it is better to give space than to keep asking.
+f|vote|哭不是軟弱，是一種表達。|Crying is not weakness. It is a form of expression.
+p|vote|再親近的人，也不需要把所有事都說出來。|Even the closest people do not need to know everything.
+p|vote|長大以後，比較難交到真心的朋友。|It gets harder to make real friends as you grow up.

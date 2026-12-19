@@ -1,0 +1,52 @@
+p|q|如果拿掉你的職稱、角色和稱呼，你是誰？|If you remove your title, roles, and the names people call you, who are you?
+fp|q|別人眼中的你，和你眼中的自己，差距最大的地方在哪裡？|Where is the biggest gap between how others see you and how you see yourself?
+p|q|有沒有一個「你」，只在某個人面前才會出現？|Is there a version of you that appears only around one particular person?
+p|q|你這輩子做過的哪一個選擇，最塑造了今天的你？|Which choice you have made has shaped who you are today the most?
+p|q|你相信人可以徹底改變嗎？你自己改變過什麼？|Do you believe people can change completely? What have you changed?
+p|q|如果你的人生有一個主題，現在這一章在寫什麼？下一章你想寫什麼？|If your life had a theme, what is this chapter about? What do you want the next to say?
+fp|q|什麼時刻，讓你覺得自己真的「活著」？|What moments make you feel truly alive?
+p|q|你現在有多少是在為自己活，多少是在為別人活？你滿意這個比例嗎？|How much of your life is for yourself, and how much for others? Are you happy with that balance?
+p|q|你怎麼看待「平凡」？如果一輩子都很平凡，你願意嗎？|How do you see being ordinary? Would you accept an ordinary life?
+p|q|你覺得人最大的遺憾，是做錯了什麼，還是沒做什麼？你傾向哪一種？|Is the biggest regret what you did wrong, or what you never did? Which do you lean toward?
+fp|q|你比較相信命運，還是選擇？|Do you believe more in fate, or in choice?
+p|q|現在擁有的東西裡，哪一樣是十年前的你不敢想的？你有好好感謝嗎？|What do you have now that you could not have imagined ten years ago? Have you given thanks for it?
+p|q|你真正擅長的是什麼？不是工作上的那種。|What are you truly good at, outside of work?
+p|q|有什麼事，是你這輩子一定要親手完成、無法交給別人的？|What is something you must do with your own hands in this life?
+p|q|你想在別人的生命裡，占一個什麼樣的位置？|What place would you like to hold in other people's lives?
+p|q|如果你的生命只剩一年，你會「停止做」什麼？|If you had one year left, what would you stop doing?
+p|q|回頭看人生，你最希望自己好好陪伴過誰？|Looking back on life, who do you most hope you showed up for?
+fp|q|對你來說，「家」是一個地方、一群人，還是一種感覺？你現在有嗎？|Is home a place, a group of people, or a feeling to you? Do you have it now?
+p|q|你最想教給下一代的一件事，是你花了多久才學會的？|What is the one thing you most want to teach the next generation, and how long did it take you to learn it?
+p|q|如果一百年後有人會讀到你寫的一句話，你想留下什麼？|If someone a hundred years from now will read one sentence from you, what would it be?
+p|q|你在什麼時候，最接近自己想成為的樣子？|When are you closest to the person you want to be?
+p|q|你的生活裡，有哪一件事你知道該改變，卻一直沒開始？|What in your life do you know needs to change but have not begun to?
+p|q|你怎麼知道自己是不是走在對的路上？|How do you know whether you are on the right path?
+fp|q|有哪一個時刻，你突然覺得自己「長大」了？|Was there a moment when you suddenly felt you had grown up?
+p|q|如果可以不受任何限制地重新選一次，你會選一樣的人生嗎？|If you could choose again without any constraints, would you choose the same life?
+f|q|你覺得爸爸媽媽眼中的你，和真正的你，差在哪裡？|What is the difference between the you your parents see and the real you?
+f|q|十年後回頭看，你希望我們一家人「最常一起做的事」是什麼？|Ten years from now, what do you hope our family will have done together most often?
+f|q|你覺得「長大」是從哪一刻開始的？|When do you think growing up begins?
+f|q|你希望我們在你的生活裡扮演什麼角色？現在的我們符合嗎？|What role do you want us to play in your life? Do we fit that now?
+p|vote|一個人真正的樣子，是在沒有人看的時候。|A person's true self shows when nobody is watching.
+p|vote|人生中最重要的事，往往要失去之後才知道。|The most important things in life are often only known after losing them.
+fp|vote|如果可以重來，我還是會選現在這條路。|If I could start over, I would still choose this path.
+p|vote|人需要一個大目標，生活才會有意義。|People need a big goal for life to feel meaningful.
+f|q|你覺得我們家最重要的一個價值觀是什麼？你同意它嗎？|What do you think is the most important value in our family? Do you agree with it?
+f|q|你覺得爸爸媽媽在你這個年紀的時候，遇過什麼難題？你想知道他們怎麼處理的嗎？|What do you think your parents struggled with at your age? Would you like to know how they handled it?
+f|q|如果可以請我們改變一個相處的方式，你會選哪一個？|If you could ask us to change one way we treat each other, which would it be?
+f|q|你最想從爸爸媽媽身上學到的一件事是什麼？|What is one thing you most want to learn from your parents?
+f|q|你覺得自己和爸爸媽媽最像的地方是什麼？最不像的呢？|What do you have most in common with your parents, and what is least alike?
+f|q|你覺得有哪些事，長大以後一定要自己決定？|What decisions do you think you must make for yourself once you grow up?
+f|q|你有沒有一個還不敢說出口的夢想？說出來之前，你在擔心什麼？|Is there a dream you have not dared to say out loud? What worries you about saying it?
+f|q|被信任是什麼感覺？我們做什麼，會讓你覺得被信任？|What does being trusted feel like? What do we do that makes you feel trusted?
+f|q|如果全家可以一起完成一件大事，你希望是什麼？|If our whole family could do one big thing together, what would you want it to be?
+f|q|你覺得怎樣才叫「活得像自己」？|What does it mean to you to live as yourself?
+f|q|十年後的你，會感謝現在的你做了什麼？|Ten years from now, what will you thank your present self for?
+f|q|你想成為什麼樣的大人？|What kind of grown-up do you want to become?
+f|q|如果要幫我們家寫一句家訓，你會寫什麼？|If you wrote one motto for our family, what would it say?
+fp|q|做決定的時候，應該先聽自己心裡的聲音，還是先聽別人的意見？|When making a decision, should you listen to your inner voice first or to other people's opinions?
+f|q|你覺得一個幸福的家需要什麼？我們現在已經有哪些？|What does a happy home need? Which of those do we already have?
+f|q|如果有一天你要去很遠的地方生活，你最想帶著我們家的什麼？|If one day you live far away, what from our family would you most want to take with you?
+f|vote|做自己想做的事，比讓爸爸媽媽放心更重要。|Doing what you want matters more than putting your parents at ease.
+f|vote|大人也會一直學習和改變。|Adults keep learning and changing too.
+f|vote|一個家不用什麼都一樣，也可以很親近。|A family does not have to be the same in everything to be close.

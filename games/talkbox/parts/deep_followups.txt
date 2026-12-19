@@ -1,0 +1,20 @@
+why|是什麼讓你這樣想的？|What led you to think that?
+why|這個想法是從什麼時候開始的？|When did you start feeling this way?
+why|如果換成十年前的你，會有一樣的答案嗎？|Would you have given the same answer ten years ago?
+example|可以舉一個實際發生的例子嗎？|Can you give a real example?
+example|你能形容一下當時的畫面嗎？|Can you describe the scene for us?
+example|這個想法，在你最近的生活裡出現過嗎？|Has this shown up in your life recently?
+feel|說到這裡，你現在的感覺是什麼？|How do you feel right now as you say this?
+feel|那一刻，你的身體有什麼反應？|What did you feel in your body at that moment?
+feel|這件事裡，對你最重要的部分是什麼？|What matters most to you about this?
+flip|如果答案是相反的，會怎麼樣？|What if the opposite were true?
+flip|有沒有人會不同意你？他們會怎麼說？|Who might disagree with you, and what would they say?
+flip|你的答案裡，哪一個部分你自己也不太確定？|Which part of your answer are you least sure about?
+future|這個想法，會怎麼影響你接下來的選擇？|How might this shape your next choice?
+future|如果想做一個小小的改變，第一步會是什麼？|If you wanted to make one small change, what would the first step be?
+future|你希望聽的人怎麼回應你？|How would you like us to respond to you?
+more|還有什麼是你還沒說到的？|What haven't you said yet?
+more|這個答案，有讓你自己意外嗎？|Did this answer surprise you?
+more|這件事，你以前跟別人說過嗎？|Have you told this to anyone before?
+more|你想把這一題送給誰，請他也回答？|Who would you like to hand this question to?
+more|如果把你的答案縮成一個詞，會是什麼？|If you shrank your answer into one word, what would it be?

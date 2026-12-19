@@ -1,5 +1,5 @@
 /* 由 build_all.py 產生，請勿手改 */
-const VERSION = "edu-games-9f7bc06f9d";
+const VERSION = "edu-games-d39930412c";
 const PRECACHE = [
   "./",
   "chinese-idiom/",
@@ -23,6 +23,8 @@ const PRECACHE = [
   "mental-models/favicon.svg",
   "mental-models/index.html",
   "talkbox/",
+  "talkbox/deep-app.js",
+  "talkbox/deep-data.js",
   "talkbox/icons/apple-touch-icon.png",
   "talkbox/icons/icon-192.png",
   "talkbox/icons/icon-512.png",

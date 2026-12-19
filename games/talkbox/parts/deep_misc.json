@@ -1,0 +1,190 @@
+{
+  "opening": {
+    "title": {
+      "zh": "開場",
+      "en": "Opening"
+    },
+    "hint": {
+      "zh": "請一位主持人念出來，或大家一起默讀。",
+      "en": "Ask one person to read this aloud, or read it silently together."
+    },
+    "paragraphs": [
+      {
+        "zh": "歡迎來到這一桌。接下來的題目，會一層比一層更靠近內心。",
+        "en": "Welcome to this table. The questions ahead will move a little closer to the heart with each layer."
+      },
+      {
+        "zh": "這裡沒有標準答案，也不比誰說得好。說的人，說到自己覺得舒服的程度就好；聽的人，先聽完，不急著評論，也不急著給建議。",
+        "en": "There are no right answers here, and no one is competing. If you are speaking, share only as much as feels comfortable. If you are listening, hear the whole story before you comment or advise."
+      },
+      {
+        "zh": "現在，請深呼吸一次，帶著好奇，一起開始。",
+        "en": "Take one slow breath now, bring your curiosity, and let us begin together."
+      }
+    ],
+    "rules": [
+      {
+        "zh": "不想回答，可以換一題，或請別人代答，不用解釋。",
+        "en": "If you would rather not answer, swap the question or ask someone else to answer. No explanation needed."
+      },
+      {
+        "zh": "聽完之後，可以追問、說聲謝謝，或說說你聽到了什麼。",
+        "en": "After listening, you can ask a follow-up, say thanks, or share what you heard."
+      },
+      {
+        "zh": "這張桌子上說的話，留在這張桌子上。",
+        "en": "What is said at this table stays at this table."
+      }
+    ],
+    "safety": {
+      "zh": "這是聊天遊戲，不是心理諮商。如果某個話題讓你很難受，請停下來，找你信任的人聊聊。台灣可以撥 1925（依舊愛我）安心專線，24 小時免費。",
+      "en": "This is a conversation game, not therapy. If a topic feels too heavy, stop and talk with someone you trust. In Taiwan, you can call 1925, the free 24-hour mental health line."
+    }
+  },
+  "levels": [
+    {
+      "key": "ice",
+      "stars": 0,
+      "name": {
+        "zh": "破冰",
+        "en": "Warm-up"
+      },
+      "intro": {
+        "zh": "先暖暖身，讓大家放鬆一下。這一層是大家一起做的小活動。",
+        "en": "Let us warm up first. These are small activities to do together."
+      },
+      "short": {
+        "zh": "破冰",
+        "en": "Warm-up"
+      }
+    },
+    {
+      "key": "daily",
+      "stars": 1,
+      "name": {
+        "zh": "日常與喜好",
+        "en": "Everyday life"
+      },
+      "intro": {
+        "zh": "先從生活裡的小地方認識彼此：你喜歡什麼、習慣什麼、在意什麼。",
+        "en": "Start with the small details of life: what you like, what you do, what you care about."
+      },
+      "short": {
+        "zh": "日常",
+        "en": "Daily"
+      }
+    },
+    {
+      "key": "values",
+      "stars": 2,
+      "name": {
+        "zh": "價值觀",
+        "en": "Values"
+      },
+      "intro": {
+        "zh": "接下來聊聊你相信什麼、在意什麼。不用說得完美，說出真實的想法就好。",
+        "en": "Now let us talk about what you believe and what matters to you. It need not be perfect. Just be honest."
+      },
+      "short": {
+        "zh": "價值觀",
+        "en": "Values"
+      }
+    },
+    {
+      "key": "heart",
+      "stars": 3,
+      "name": {
+        "zh": "情感",
+        "en": "Feelings"
+      },
+      "intro": {
+        "zh": "這一層會更靠近內心。只說你願意說的；不想答，換題就好。",
+        "en": "This layer goes closer to the heart. Share only what you want to. If you would rather not answer, just swap the card."
+      },
+      "short": {
+        "zh": "情感",
+        "en": "Heart"
+      }
+    },
+    {
+      "key": "self",
+      "stars": 4,
+      "name": {
+        "zh": "身份與意義",
+        "en": "Identity and meaning"
+      },
+      "intro": {
+        "zh": "最後這一層，問的是你是誰、你想怎麼活。慢慢想，沒有時間限制。",
+        "en": "The last layer asks who you are and how you want to live. Take your time. There is no clock."
+      },
+      "short": {
+        "zh": "身份",
+        "en": "Self"
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "skip",
+      "name": {
+        "zh": "跳過卡",
+        "en": "Skip"
+      },
+      "desc": {
+        "zh": "這一輪你可以休息，直接換下一位。",
+        "en": "You may rest this round. Pass to the next player."
+      }
+    },
+    {
+      "id": "pick",
+      "name": {
+        "zh": "指定卡",
+        "en": "Pick"
+      },
+      "desc": {
+        "zh": "你抽到的下一題，由你指定任何一位回答，也可以指定自己。",
+        "en": "For your next question, you choose who answers, even yourself."
+      }
+    },
+    {
+      "id": "reverse",
+      "name": {
+        "zh": "反轉卡",
+        "en": "Reverse"
+      },
+      "desc": {
+        "zh": "方向反過來！從現在開始往另一邊輪流，你再抽一題。",
+        "en": "Direction flips! Play continues the other way, and you draw again."
+      }
+    },
+    {
+      "id": "all",
+      "name": {
+        "zh": "同場加映",
+        "en": "Everyone"
+      },
+      "desc": {
+        "zh": "下一題，每個人都回答，從你開始。",
+        "en": "On the next question, everyone answers, starting with you."
+      }
+    }
+  ],
+  "closing": {
+    "title": {
+      "zh": "謝謝大家",
+      "en": "Thank you, everyone"
+    },
+    "text": {
+      "zh": "謝謝你們願意把真實的自己放在桌上。今天說的話，可以帶回去慢慢想。",
+      "en": "Thank you for putting something real on the table today. Take what you heard home and keep thinking about it."
+    },
+    "lead": {
+      "zh": "最後，請每個人回答一題：",
+      "en": "One last round. Everyone answers:"
+    }
+  },
+  "vote_hint": {
+    "zh": "數到三，大家同時比出 👍 同意或 👎 不同意，再輪流說理由。",
+    "en": "On three, everyone shows 👍 agree or 👎 disagree at the same time, then takes turns giving reasons."
+  }
+}

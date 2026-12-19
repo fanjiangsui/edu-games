@@ -1,0 +1,33 @@
+fp|q|你桌上或房間裡，哪一樣東西最能代表現在的你？為什麼？|Which object on your desk or in your room best represents who you are right now? Why?
+fp|q|你有沒有一個別人覺得很怪、但你很堅持的小習慣？|Do you have a small habit others find odd but you insist on?
+fp|q|哪一種「小奢侈」是你覺得花錢很值得的？|What small luxury do you think is worth spending money on?
+fp|q|如果要用一首歌、一本書或一部電影向陌生人介紹你，你會選哪一個？|If you had to introduce yourself to a stranger with one song, book, or movie, which would you pick?
+fp|q|第一次見到你的人，常常會誤會你什麼？|What do people often get wrong about you when they first meet you?
+fp|q|最近有什麼事，讓你一頭栽進去、忘了時間？|What has made you lose track of time lately?
+fp|q|你手機裡有沒有一張照片，你留著不是因為好看，而是因為它有故事？|Is there a photo on your phone you keep not because it looks good, but because it has a story?
+fp|q|最近買的東西裡，哪一樣讓你覺得「這錢花得真值得」？|Of the things you bought recently, which felt like money well spent?
+p|q|你交朋友的時候，最容易被什麼特質吸引？|What quality draws you to someone when making friends?
+fp|q|你有哪一個「怪脾氣」，其實也是你的優點？|Which of your quirks is secretly a strength?
+fp|q|如果可以讓世界上某一種聲音消失，你選哪一個？|If one sound could disappear from the world, which would you choose?
+fp|q|你是計畫派還是臨場派？說一次你的計畫「失敗得很好玩」的經驗。|Are you a planner or an improviser? Share a time when your plan failed in a fun way.
+fp|q|有什麼事你小時候覺得很酷，現在想起來有點好笑？|What did you think was cool as a kid that now makes you laugh?
+fp|q|什麼樣的人，最容易把你逗笑？|What kind of person makes you laugh most easily?
+fp|q|你收藏的東西裡，有沒有一樣是不讓別人碰的？|Is there something in your collection you will not let anyone touch?
+fp|q|什麼天氣、什麼音樂、什麼地點組合在一起，會讓你覺得「現在剛剛好」？|What combination of weather, music, and place makes you feel "this is just right"?
+fp|q|如果要把你每天的一個習慣教給外星人，你會挑哪一個？|If you had to teach an alien one of your daily habits, which would you pick?
+fp|q|有沒有一個只有家人才會叫的暱稱？它有什麼故事？|Is there a nickname only your family uses? What is the story behind it?
+fp|q|有哪一種味道，是你到哪裡都找不到、只有家裡才有的？|What taste or smell can you only find at home?
+fp|q|你有沒有一個習慣，是你覺得「最不像自己」的？|What is one habit of yours that feels least like you?
+fp|q|你一個人度過的完美下午，會是什麼樣子？|What does a perfect afternoon alone look like for you?
+f|q|你有沒有一個只有自己才懂的小規矩？比如先吃什麼、先穿哪一隻襪子。|Do you have a tiny rule only you understand, like what to eat first or which sock to put on first?
+f|q|如果你可以決定學校的一條新規矩，你會訂什麼？為什麼？|If you could make one new rule at school, what would it be and why?
+f|q|你覺得爸爸媽媽做的哪一件事，你一直搞不懂為什麼？|What is one thing your parents do that you have never understood?
+f|q|你覺得我們家有哪個習慣，是別人家沒有的？|What habit does our family have that other families do not?
+fp|q|最近有什麼東西，你一直想換新，卻又捨不得換？|Is there something you have wanted to replace but cannot let go of?
+fp|vote|早上的腦袋，比晚上更容易有好點子。|Your best ideas come in the morning, not at night.
+fp|vote|看過劇透的電影，還是可以很好看。|A movie can still be great even after spoilers.
+fp|vote|手寫的卡片，比訊息更有誠意。|A handwritten card shows more sincerity than a text message.
+p|vote|一個人旅行，比跟朋友旅行更有收穫。|Traveling alone gives you more than traveling with friends.
+fp|vote|聊天時冷場一點都不尷尬，反而是好事。|Silence in a conversation is not awkward. It is a good thing.
+f|vote|大人也會怕黑、怕蟲、怕打針。|Grown-ups are also afraid of the dark, bugs, and shots.
+fp|vote|長大以後，「玩」比小時候更重要。|Play matters even more when you are grown up.
