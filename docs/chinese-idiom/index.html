@@ -141,6 +141,37 @@ button:disabled { cursor: not-allowed; }
 .modal-msg { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
 #levels.locked .chip.on:disabled { opacity: 1; }
 #levels .lock { font-size: 14px; align-self: center; }
+/* ---------- 限時配對 ---------- */
+:root { --board: #1f3346; --board-frame: #e9a27f; --pieceL: #f4e3a1; --pieceR: #a8e09a; --piece-ink: #2b2420; }
+.mtop { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.mclock { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.mclock.hurry { color: var(--bad); }
+.mscore { font-size: 24px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.banner { min-height: 76px; display: flex; align-items: center; gap: 12px; padding: 10px 14px; }
+.banner .bw { flex: none; }
+.banner .bm { font-size: 15px; color: var(--muted); min-width: 0; flex: 1; }
+.banner .speak { flex: none; }
+.idiom-banner { font-size: 24px; font-weight: 800; letter-spacing: 3px; white-space: nowrap; line-height: 1.9; }
+.board { position: relative; margin-top: 12px; border-radius: 16px; background: var(--board); border: 8px solid var(--board-frame);
+  overflow: hidden; touch-action: manipulation; min-height: 300px; }
+.piece { position: absolute; width: var(--pw, 110px); height: 54px; transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  border: none; border-radius: 10px; font: inherit; font-size: 22px; font-weight: 800; letter-spacing: 2px; color: var(--piece-ink);
+  box-shadow: 0 3px 0 rgba(0,0,0,.28); cursor: pointer; padding: 0;
+  transition: transform .12s ease, box-shadow .12s ease, left .3s ease, top .3s ease, opacity .3s ease; }
+.piece.L { background: var(--pieceL); padding-right: 8px; }
+.piece.L::after { content: ""; position: absolute; right: -9px; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--pieceL); }
+.piece.R { background: var(--pieceR); padding-left: 10px; }
+.piece.R::before { content: ""; position: absolute; left: -9px; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--board); }
+@media (hover: hover) { .piece:not(.sel):not(.ok):hover { transform: translate(-50%, -56%) rotate(var(--rot, 0deg)); box-shadow: 0 7px 0 rgba(0,0,0,.28); } }
+.piece:active { transform: translate(-50%, -50%) scale(.96); }
+.piece.sel { transform: translate(-50%, -50%) scale(1.1); box-shadow: 0 0 0 4px #fff, 0 8px 16px rgba(0,0,0,.4); z-index: 3; }
+.piece:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.piece.ok { transform: translate(-50%, -50%) scale(1.08); box-shadow: 0 0 0 4px var(--good); z-index: 2; opacity: .0; transition-delay: 0s, 0s, 0s, 0s, .2s; }
+.piece.shake { animation: shake .35s; }
+.piece { animation: piece-in .3s ease-out; }
+@keyframes piece-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes shake { 0%, 100% { margin-left: 0; } 25% { margin-left: -8px; } 75% { margin-left: 8px; } }
+@media (prefers-reduced-motion: reduce) { .piece { transition: none; } .piece.shake { animation: none; } }
 .pop { animation: pop .25s ease-out; }
 @keyframes pop { from { transform: scale(.96); opacity: .4; } to { transform: none; opacity: 1; } }
 </style>
@@ -169,6 +200,7 @@ const LONG_EXTRA = 15;       // 故事題比較長，多給 15 秒
 
 const state = {
   level: 0, count: 10, timer: 30, sound: true, quiz: null,
+  matchTime: 90, match: null,   // 限時配對：秒數、目前這一局
   seen: new Map(),
   idiomSeen: new Map(), // 成語 id → 本次開啟後被考過幾次（讓所有成語輪流出現）      // 題目變化 key → 本次開啟後出現過幾次（讓下一輪優先出沒看過的題型）
   best: new Map()       // `${難度}-${題數}-${計時}` → 最高分（只存在這次開啟的頁面中）
@@ -259,7 +291,7 @@ document.addEventListener("pointerdown", () => audio(), { once: true });
 
 /* ---------- 確認視窗：不用瀏覽器內建 confirm()，避免在部分環境被封鎖 ---------- */
 function askConfirm(message, okText, onOk) {
-  const z = state.quiz;
+  const z = matchActive() ? state.match : state.quiz;
   if (z && z.pause) z.pause();                 // 作答中跳出視窗時，計時暫停
   const close = ok => {
     overlay.remove(); document.removeEventListener("keydown", onKey);
@@ -283,7 +315,7 @@ function stopTimer() { if (tickTimer) { clearInterval(tickTimer); tickTimer = nu
 
 /* ---------- 難度篩選 ---------- */
 // 挑戰進行中（還沒到成績頁）就鎖住難度，避免一按就把這一局丟掉
-const quizActive = () => !!(state.quiz && !state.quiz.done);
+const quizActive = () => !!(state.quiz && !state.quiz.done) || matchActive();   // 闖關或限時配對進行中
 function renderLevels() {
   const box = document.getElementById("levels");
   const locked = quizActive();
@@ -463,12 +495,17 @@ function showHome() {
       h("b", { style: "display:block;margin-top:12px" }, "計時"),
       h("div", { class: "chips", style: "margin-top:8px" },
         TIMERS.map(([t, name]) => h("button", { class: "chip" + (state.timer === t ? " on" : ""), onclick: () => { state.timer = t; showHome(); } }, name))),
+      h("b", { style: "display:block;margin-top:12px" }, "限時配對秒數"),
+      h("div", { class: "chips", style: "margin-top:8px" },
+        MATCH_TIMES.map(t => h("button", { class: "chip" + (state.matchTime === t ? " on" : ""), onclick: () => { state.matchTime = t; showHome(); } }, `${t} 秒`))),
       h("b", { style: "display:block;margin-top:12px" }, "音效"),
       h("div", { class: "chips", style: "margin-top:8px" },
         [[true, "開"], [false, "關"]].map(([on, name]) => h("button", { class: "chip" + (state.sound === on ? " on" : ""), onclick: () => { state.sound = on; if (on) SFX.tick(); showHome(); } }, name)))),
     h("div", { class: "menu" },
       h("button", { class: "btn", onclick: startQuiz, disabled: !n },
         h("b", {}, `闖關挑戰（${eff} 題）`), h("small", {}, state.timer ? `每題 ${state.timer} 秒，答得快有加分；同一個成語會換題型` : "不計時，慢慢想；同一個成語會換題型")),
+      h("button", { class: "btn", onclick: startMatch, disabled: n < MATCH_PAIRS },
+        h("b", {}, `限時配對（${state.matchTime} 秒）`), h("small", {}, "把前兩個字和後兩個字拼成成語，看看能拼出幾個")),
       h("button", { class: "btn", onclick: showCards, disabled: !n },
         h("b", {}, "成語卡片"), h("small", {}, "看注音、故事、例句和容易寫錯的字"))),
     h("details", { class: "rules" },
@@ -477,7 +514,8 @@ function showHome() {
         h("li", {}, `答對：入門成語 ${BASE_POINTS[1]} 分、進階 ${BASE_POINTS[2]} 分、高階 ${BASE_POINTS[3]} 分`),
         h("li", {}, `連對加成：連續第 2 題起每題多 ${COMBO_STEP} 分，最多 +${COMBO_MAX}`),
         h("li", {}, `計時模式：越快答對加越多，最多 +${SPEED_MAX}；故事題多給 ${LONG_EXTRA} 秒`),
-        h("li", {}, "答錯或時間到：不扣分，但連對歸零"))),
+        h("li", {}, "答錯或時間到：不扣分，但連對歸零"),
+        h("li", {}, "限時配對：時間內每拼出一個成語算 1 個，配錯不扣分；最高紀錄依難度和秒數分開記"))),
     h("div", { class: "row", style: "margin-top:20px" },
       h("span", { class: "muted" }, `資料版本 ${DATA.version}・離線可玩・內容由 AI 協助整理，可能有誤`),
       h("button", { class: "link", onclick: () => {
@@ -690,8 +728,220 @@ function showResult() {
   );
 }
 
+/* =================================================================
+   限時配對：左邊是成語前兩字（黃色拼圖），右邊是後兩字（綠色拼圖），
+   在時間內拼出越多成語越好；拼對一組就補一組新的
+   ================================================================= */
+const MATCH_TIMES = [60, 90, 120];
+const MATCH_PAIRS = 5;                 // 畫面上同時有幾組
+const MATCH_HURRY = 10;                // 最後幾秒變紅、發出提示音
+const idiomByText = new Map(ITEMS.map(it => [it.idiom, it]));
+const matchActive = () => !!(state.match && !state.match.done);
+const fmtClock = s => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+
+// 挑下一個成語：避開畫面上已有的前半／後半，也避開「跟畫面上的卡片交叉也能拼成另一個成語」的組合，
+// 這樣畫面上每張卡片都只有一個正確夥伴；優先挑這次開啟後被考過最少次的成語
+function pickMatchIdiom(m) {
+  const onL = new Set(m.cards.filter(c => c.side === "L").map(c => c.text));
+  const onR = new Set(m.cards.filter(c => c.side === "R").map(c => c.text));
+  const onIds = new Set(m.cards.map(c => c.id));
+  const ok = it => {
+    const L = it.idiom.slice(0, 2), R = it.idiom.slice(2);
+    if (onIds.has(it.id) || onL.has(L) || onR.has(R)) return false;
+    for (const r of onR) if (idiomByText.has(L + r)) return false;
+    for (const l of onL) if (idiomByText.has(l + R)) return false;
+    return true;
+  };
+  let cands = m.pool.filter(it => !m.used.has(it.id) && ok(it));
+  if (!cands.length) { m.used.clear(); cands = m.pool.filter(ok); }   // 整個範圍都拼過了，重新輪一次
+  if (!cands.length) return null;
+  const seen = it => state.idiomSeen.get(it.id) || 0;
+  const min = Math.min(...cands.map(seen));
+  return pick(cands.filter(it => seen(it) === min));
+}
+
+// 版面：把黑板切成格子，每張卡片放在一個空格裡，再加一點隨機偏移和傾斜，看起來是散落的但不會重疊
+function layoutBoard(m) {
+  const w = m.boardEl.clientWidth;
+  const slotW = w / m.cols, slotH = 76;
+  m.pieceW = Math.min(124, slotW - 18);
+  m.boardEl.style.height = `${m.rows * slotH + 28}px`;   // 上下多留一點，傾斜的卡片才不會壓到黑板邊框
+  m.boardEl.style.setProperty("--pw", `${m.pieceW}px`);
+  for (const c of m.cards) {
+    const col = c.slot % m.cols, row = Math.floor(c.slot / m.cols);
+    const slackX = Math.max(0, (slotW - m.pieceW - 18) / 2);
+    c.el.style.left = `${(col + 0.5) * slotW + c.jx * slackX}px`;
+    c.el.style.top = `${(row + 0.5) * slotH + 10 + c.jy * 8}px`;
+  }
+}
+
+function placePiece(m, card) {
+  const free = m.slots.map((v, i) => v ? -1 : i).filter(i => i >= 0);
+  card.slot = pick(free); m.slots[card.slot] = true;
+  card.jx = Math.random() * 2 - 1; card.jy = Math.random() * 2 - 1;
+  card.el = h("button", { class: `piece ${card.side}`, style: `--rot:${(Math.random() * 8 - 4).toFixed(1)}deg`,
+    "aria-label": card.side === "L" ? `前半：${card.text}` : `後半：${card.text}`, onclick: () => tapPiece(m, card) }, card.text);
+  m.boardEl.append(card.el);
+  m.cards.push(card);
+}
+
+function spawnPairs(m) {
+  while (m.cards.length / 2 < MATCH_PAIRS) {
+    const it = pickMatchIdiom(m);
+    if (!it || m.slots.filter(v => !v).length < 2) break;
+    m.used.add(it.id);
+    placePiece(m, { id: it.id, side: "L", text: it.idiom.slice(0, 2) });
+    placePiece(m, { id: it.id, side: "R", text: it.idiom.slice(2) });
+  }
+  layoutBoard(m);
+}
+
+function removePiece(m, card) {
+  m.slots[card.slot] = false;
+  m.cards = m.cards.filter(c => c !== card);
+  card.el.remove();
+}
+
+function setSelected(m, card) {
+  if (m.sel) m.sel.el.classList.remove("sel");
+  m.sel = card;
+  if (card) card.el.classList.add("sel");
+}
+
+function tapPiece(m, card) {
+  if (m.done || card.busy) return;
+  if (!m.sel || m.sel === card || m.sel.side === card.side) return setSelected(m, m.sel === card ? null : card);
+  const L = card.side === "L" ? card : m.sel, R = card.side === "R" ? card : m.sel;
+  setSelected(m, null);
+  const it = idiomByText.get(L.text + R.text);
+  if (it) {
+    m.score++; m.combo++; m.maxCombo = Math.max(m.maxCombo, m.combo);
+    m.matched.push(it);
+    state.idiomSeen.set(it.id, (state.idiomSeen.get(it.id) || 0) + 1);
+    SFX.correct(m.combo);
+    L.busy = R.busy = true;
+    // 右半往左半靠過去，拼起來後一起淡出
+    R.el.style.left = `${parseFloat(L.el.style.left) + m.pieceW - 6}px`; R.el.style.top = L.el.style.top;
+    L.el.classList.add("ok"); R.el.classList.add("ok");
+    m.scoreEl.textContent = m.score;
+    m.comboEl.textContent = m.combo >= 2 ? `連對 ${m.combo}` : "";
+    showBanner(m, it);
+    setTimeout(() => {
+      if (state.match !== m) return;
+      removePiece(m, L); removePiece(m, R);
+      // 保險：萬一拼到的不是原本那一組，把落單的另一半也收掉
+      for (const c of [...m.cards]) if (!m.cards.some(o => o !== c && o.id === c.id)) removePiece(m, c);
+      if (!m.done) spawnPairs(m);
+    }, 420);
+  } else {
+    m.combo = 0; m.wrong++;
+    m.comboEl.textContent = "";
+    SFX.wrong();
+    for (const c of [L, R]) { c.el.classList.remove("shake"); void c.el.offsetWidth; c.el.classList.add("shake"); }
+  }
+}
+
+function showBanner(m, it) {
+  m.bannerEl.replaceChildren(
+    h("div", { class: "bw" }, rubyIdiom(it, "idiom-banner")),
+    h("div", { class: "bm" }, it.meaning),
+    canSpeak ? h("button", { class: "speak", "aria-label": "念給我聽", onclick: () => speak(it.tts || it.idiom) }, "🔊") : null);
+  m.bannerEl.classList.remove("pop"); void m.bannerEl.offsetWidth; m.bannerEl.classList.add("pop");
+}
+
+function startMatch() {
+  stopTimer();
+  const p = pool();
+  const m = state.match = {
+    pool: shuffle(p), used: new Set(), cards: [], slots: [], sel: null,
+    score: 0, combo: 0, maxCombo: 0, wrong: 0, matched: [], time: state.matchTime, done: false
+  };
+  state.quiz = null;
+  m.clockEl = h("span", { class: "mclock" }, fmtClock(m.time));
+  m.scoreEl = h("b", { class: "mscore" }, "0");
+  m.comboEl = h("span", { class: "streak" }, "");
+  m.barEl = h("i", { style: "width:100%" });
+  m.bannerEl = h("div", { class: "card banner" },
+    h("div", { class: "bm" }, "先點一張黃色卡（前兩個字），再點一張綠色卡（後兩個字），拼成一個成語。"));
+  m.boardEl = h("div", { class: "board", role: "group", "aria-label": "成語拼圖" });
+  render(
+    h("div", { class: "mtop" },
+      h("span", {}, "⏱ ", m.clockEl),
+      h("span", {}, m.comboEl, " 完成 ", m.scoreEl, " 個")),
+    h("div", { class: "timer-row" }, h("div", { class: "timer" }, m.barEl)),
+    m.bannerEl,
+    m.boardEl,
+    h("div", { class: "grid", style: "margin-top:12px" },
+      h("button", { class: "btn ghost", onclick: () => askConfirm("要重新開始嗎？這一局的成績不會保留。", "重新開始", startMatch) }, "重新開始"),
+      h("button", { class: "btn ghost", onclick: () => askConfirm("確定要離開這一局嗎？這一局的成績不會保留。", "離開", () => { state.match = null; showHome(); }) }, "離開"))
+  );
+  m.cols = m.boardEl.clientWidth < 520 ? 3 : 4;
+  m.rows = Math.ceil(MATCH_PAIRS * 2 / m.cols) + 1;
+  m.slots = new Array(m.cols * m.rows).fill(false);
+  spawnPairs(m);
+
+  // 計時：可暫停（跳出確認視窗時）
+  const limit = m.time * 1000, t0 = performance.now();
+  let pausedAt = null, pausedMs = 0, lastSec = m.time;
+  const elapsed = () => (pausedAt ?? performance.now()) - t0 - pausedMs;
+  m.pause = () => { if (pausedAt == null) pausedAt = performance.now(); };
+  m.resume = () => { if (pausedAt != null) { pausedMs += performance.now() - pausedAt; pausedAt = null; } };
+  tickTimer = setInterval(() => {
+    if (pausedAt != null || m.done) return;
+    const left = limit - elapsed();
+    const sec = Math.max(0, Math.ceil(left / 1000));
+    m.barEl.style.width = `${Math.max(0, left / limit) * 100}%`;
+    m.barEl.className = sec <= MATCH_HURRY ? "hurry" : "";
+    m.clockEl.classList.toggle("hurry", sec <= MATCH_HURRY);
+    if (sec !== lastSec) { lastSec = sec; m.clockEl.textContent = fmtClock(sec); if (sec > 0 && sec <= MATCH_HURRY) SFX.tick(); }
+    if (left <= 0) finishMatch(m);
+  }, 100);
+}
+
+function finishMatch(m) {
+  if (m.done) return;
+  stopTimer();
+  m.done = true;
+  const key = `match-${state.level}-${m.time}`;
+  const prev = state.best.get(key);
+  m.isRecord = prev != null && m.score > prev;
+  if (prev == null || m.score > prev) state.best.set(key, m.score);
+  m.best = state.best.get(key);
+  // 星等：以「每幾秒拼出一個」換算，90 秒約 15／9／5 個
+  const rate = m.score / m.time;
+  m.stars = rate >= 1 / 6 ? 3 : rate >= 1 / 10 ? 2 : rate >= 1 / 18 ? 1 : 0;
+  SFX.finish(m.stars);
+  showMatchResult();
+}
+
+function showMatchResult() {
+  const m = state.match;
+  const msg = ["多玩幾次，會越拼越快！", "不錯喔，繼續加油！", "好快的手，再接再厲！", "太厲害了，成語拼圖高手！"][m.stars];
+  render(
+    h("div", { class: "card hero pop" },
+      h("div", { class: "stars" }, "★".repeat(m.stars) + "☆".repeat(3 - m.stars)),
+      h("div", { class: "muted" }, `${m.time} 秒內完成`),
+      h("div", { class: "score" }, m.score, h("small", {}, " 個成語")),
+      m.isRecord ? h("div", { class: "record" }, "新紀錄！") : null,
+      h("p", {}, msg)),
+    h("div", { class: "stats" },
+      h("div", {}, h("b", {}, m.maxCombo), h("span", {}, "最多連對")),
+      h("div", {}, h("b", {}, m.wrong), h("span", {}, "配錯次數")),
+      h("div", {}, h("b", {}, m.best), h("span", {}, "最高紀錄"))),
+    m.matched.length ? h("div", { class: "card", style: "margin-top:12px" },
+      h("b", {}, "這一局拼出的成語"), h("span", { class: "muted" }, "（點一下看成語卡）"),
+      h("div", { class: "grid", style: "margin-top:10px" },
+        m.matched.map(it => h("button", { class: "tile", onclick: () => showDetail(it.id, { fn: showMatchResult, label: "回到成績" }) }, rubyIdiom(it, "idiom-mid"))))) : null,
+    h("div", { class: "stack", style: "margin-top:14px" },
+      h("button", { class: "btn primary", onclick: startMatch }, "再玩一次"),
+      h("button", { class: "btn ghost", onclick: showHome }, "回首頁"))
+  );
+}
+
+window.addEventListener("resize", () => { const m = state.match; if (m && !m.done && m.boardEl && m.boardEl.isConnected) layoutBoard(m); });
+
 document.getElementById("home-link").addEventListener("click", () => {
-  if (quizActive()) askConfirm("確定要離開這一局嗎？這一局的分數不會保留。", "離開", () => { state.quiz = null; showHome(); });
+  if (quizActive()) askConfirm("確定要離開這一局嗎？這一局的分數不會保留。", "離開", () => { state.quiz = null; state.match = null; showHome(); });
   else showHome();
 });
 renderLevels();
