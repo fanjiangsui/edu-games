@@ -18,3 +18,21 @@ more|這個答案，有讓你自己意外嗎？|Did this answer surprise you?
 more|這件事，你以前跟別人說過嗎？|Have you told this to anyone before?
 more|你想把這一題送給誰，請他也回答？|Who would you like to hand this question to?
 more|如果把你的答案縮成一個詞，會是什麼？|If you shrank your answer into one word, what would it be?
+why|你是怎麼學會這樣想的？|How did you come to think this way?
+why|如果有人不同意你，你覺得他們可能是基於什麼理由？|If someone disagreed, what reason might they have?
+why|這件事對你來說，為什麼特別重要？|Why is this especially important to you?
+example|可以說一個你親身經歷的例子嗎？|Can you share an example from your own life?
+example|你記得最清楚的那一次是什麼情況？|What is the occasion you remember most clearly?
+example|你周圍有沒有誰，是你覺得做得到這一點的人？|Is there someone around you who does this well?
+feel|說到這裡，你現在身體或心裡有什麼感覺？|As you say this, what do you feel in your body or heart?
+feel|這件事現在回想起來，是什麼心情？|How do you feel looking back on this now?
+feel|如果用一個顏色或一個詞來形容那個感覺，會是什麼？|If you described that feeling with a color or a word, what would it be?
+flip|如果換成我問你，反過來你會怎麼回答？|If I asked you the opposite, how would you answer?
+flip|你覺得另一個人聽到這個問題，答案會和你一樣嗎？|Do you think someone else would answer the same?
+flip|如果你的答案是相反的，你的人生會有什麼不同？|If your answer were the opposite, how would your life differ?
+future|你希望一年後，這個答案會有什麼不同？|What do you hope will be different about this answer in a year?
+future|你想為這件事做點什麼嗎？第一步是什麼？|Would you like to do something about this? What is the first step?
+future|如果有人也面臨一樣的情況，你會給他什麼建議？|If someone faced the same situation, what advice would you give?
+more|還有嗎？再多說一點。|Anything else? Tell us a bit more.
+more|你剛剛說的這一句，可以再解釋一下嗎？|Could you explain what you just said a little more?
+more|這背後還有什麼是你還沒說的嗎？|Is there anything behind this you have not said yet?

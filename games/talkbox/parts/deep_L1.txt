@@ -31,3 +31,66 @@ p|vote|一個人旅行，比跟朋友旅行更有收穫。|Traveling alone gives
 fp|vote|聊天時冷場一點都不尷尬，反而是好事。|Silence in a conversation is not awkward. It is a good thing.
 f|vote|大人也會怕黑、怕蟲、怕打針。|Grown-ups are also afraid of the dark, bugs, and shots.
 fp|vote|長大以後，「玩」比小時候更重要。|Play matters even more when you are grown up.
+fp|q|如果你可以讓一天多出兩個小時，你會拿來做什麼？|If your day had two extra hours, what would you do with them?
+fp|q|你最近一次笑到停不下來是為了什麼？|What was the last thing that made you laugh so hard you could not stop?
+fp|q|有哪一種天氣最能讓你心情變好？為什麼？|Which kind of weather lifts your mood the most? Why?
+fp|q|你有沒有一個一個人時才會做的小儀式？|Do you have a small ritual you only do when you are alone?
+fp|q|如果可以一輩子只吃三種食物，你會選哪三種？|If you could eat only three foods for the rest of your life, which three would you pick?
+fp|q|你最常拿起手機做的事是什麼？你喜歡這個習慣嗎？|What do you most often reach for your phone to do? Do you like that habit?
+fp|q|哪一個地方讓你一走進去就覺得安心？|Which place makes you feel at ease the moment you walk in?
+fp|q|你覺得自己是早上型還是晚上型？這對你的生活有什麼影響？|Are you a morning person or a night person? How does it shape your life?
+fp|q|最近有什麼東西你本來不期待，結果卻很喜歡？|What did you not expect much from recently but ended up loving?
+fp|q|如果有一個神奇的抽屜，可以拿出任何一樣小東西，你想先拿什麼？|If you had a magic drawer that could produce any small object, what would you take out first?
+fp|q|你最喜歡哪一個季節？它讓你想起什麼？|Which season do you like most? What does it remind you of?
+fp|q|你最近學會了什麼小事，讓你覺得有點得意？|What small thing have you learned lately that made you a bit proud?
+fp|q|你覺得一個完美的週末早晨是什麼樣子？|What does a perfect weekend morning look like to you?
+fp|q|有沒有哪一首歌，一聽到就會想起某個時期？|Is there a song that instantly takes you back to a certain time in your life?
+fp|q|如果你可以馬上擁有一項小技能，你會選什麼？|If you could instantly gain one small skill, what would it be?
+fp|q|你每天最期待的是哪一個時刻？|Which moment of the day do you look forward to most?
+fp|q|你最討厭的家事或雜事是什麼？有沒有什麼方法讓它變得好一點？|What chore do you dislike most? Is there anything that makes it a bit better?
+fp|q|有沒有哪一個味道，會讓你想到某個人或某段時光？|Is there a smell that reminds you of a certain person or time?
+fp|q|你覺得自己最近太忙還是太閒？你想調整嗎？|Do you feel too busy or too idle lately? Would you change that?
+fp|q|如果可以瞬間移動到任何一個地方吃午餐，你會去哪裡？|If you could teleport anywhere for lunch, where would you go?
+fp|q|你最常在什麼時候發呆？發呆時通常想些什麼？|When do you daydream most? What do you usually think about?
+fp|q|你有沒有一件穿很久、怎麼樣都捨不得丟的衣服或東西？|Do you have an item you have worn or kept for years and cannot let go of?
+fp|q|你喜歡計畫好再出發，還是走到哪算到哪？|Do you like to plan everything first, or go and see what happens?
+fp|q|最近有沒有一個小小的好消息，讓你一整天心情不錯？|Has a small piece of good news lately made your whole day better?
+fp|q|你覺得哪一種聲音最好聽？哪一種最煩人？|Which sound do you find most pleasant, and which most annoying?
+fp|q|如果有一天不用手機也不用螢幕，你會怎麼過？|If you had a whole day without phones or screens, how would you spend it?
+fp|q|你有沒有一個一直想去、但還沒去的地方？是什麼讓你還沒出發？|Is there a place you have always wanted to visit but have not? What has held you back?
+fp|q|你最近一次被別人的小舉動暖到是什麼時候？|When were you last warmed by a small thing someone did?
+fp|q|如果可以在一個地方住一個月，你想住在哪裡？|If you could live in one place for a month, where would it be?
+fp|q|你覺得哪一個小習慣，讓你的日子過得比較順？|Which small habit makes your days run more smoothly?
+fp|vote|週末最好的安排是什麼都不安排。|The best weekend plan is no plan at all.
+fp|vote|一個人吃飯其實很自在。|Eating alone is actually quite comfortable.
+fp|vote|比起新的體驗，我更喜歡熟悉的老地方。|I prefer familiar old places to new experiences.
+fp|vote|下雨天是一個適合待在家裡的好理由。|A rainy day is a good excuse to stay home.
+p|q|你下班後最想做的第一件事是什麼？|What is the first thing you want to do after work?
+p|q|如果可以跟任何一位同事或朋友交換一天生活，你想換誰的？|If you could swap lives for a day with a friend or colleague, whose would you pick?
+p|q|你最近一次花錢花得很開心是買了什麼？|What was the last purchase that made you really happy?
+p|q|你手機裡最近最常聽的是什麼？它反映了你的什麼心情？|What have you been listening to most on your phone? What mood does it reflect?
+p|q|你有沒有一個十年前和現在都沒變的興趣？|Is there an interest you have kept unchanged for ten years?
+p|q|你理想中的一個普通星期三是什麼樣子？|What does your ideal ordinary Wednesday look like?
+p|q|你最近有沒有哪一件事，是你一直拖著沒做的？|Is there something you have kept putting off lately?
+p|q|你覺得自己最像哪一種動物？為什麼？|Which animal do you think you are most like? Why?
+p|q|有什麼東西是你覺得大家都愛、但你就是無感的？|What does everyone seem to love that leaves you cold?
+p|q|如果明天可以請一天假，你會怎麼用？|If you could take tomorrow off, how would you use it?
+p|q|你通常怎麼讓自己從壞心情裡走出來？|How do you usually pull yourself out of a bad mood?
+p|q|你的家鄉或長大的地方，有什麼是別的地方沒有的？|What does your hometown have that other places do not?
+p|vote|我比較喜歡聊天，不太喜歡打字。|I would rather talk than text.
+p|vote|我可以連續好幾天吃一樣的東西也不膩。|I can eat the same food for days without getting bored.
+f|q|你今天在學校或外面看到最好笑的事是什麼？|What was the funniest thing you saw at school or outside today?
+f|q|如果可以選一種超能力讓上學變輕鬆，你會選什麼？|If you could pick a superpower to make school easier, what would it be?
+f|q|你最想跟爸爸或媽媽一起去哪裡玩？|Where would you most like to go with Mom or Dad?
+f|q|你最喜歡家裡哪一個角落？為什麼？|Which corner of our home do you like most? Why?
+f|q|你覺得全家一起做什麼事最有趣？|What do you think is the most fun thing we do together as a family?
+f|q|你最想學的一件新東西是什麼？|What is one new thing you most want to learn?
+f|q|有沒有哪一道菜，是你覺得只有在家才吃得到的味道？|Is there a dish that tastes like it can only come from home?
+f|q|你覺得今天的我們，可以一起變出什麼好玩的新規則？|What fun new rule could we invent together today?
+f|q|你睡前最喜歡想的一件事是什麼？|What do you like thinking about most before bed?
+f|q|如果我們家養一隻動物，你想養什麼？你會怎麼照顧牠？|If our family got a pet, what would you want and how would you take care of it?
+f|q|你最近最想要的一樣東西是什麼？它為什麼吸引你？|What is the one thing you want most right now, and why does it appeal to you?
+f|q|有哪一個節日或活動，你一直期待它到來？|Which holiday or event do you always look forward to?
+f|q|你覺得哪一個朋友最會逗你開心？他是怎麼做到的？|Which friend is best at cheering you up, and how do they do it?
+f|vote|我比較喜歡待在家，不喜歡一直出門。|I prefer staying home to going out all the time.
+f|vote|全家一起吃飯是一天裡很重要的事。|Eating together as a family is an important part of the day.

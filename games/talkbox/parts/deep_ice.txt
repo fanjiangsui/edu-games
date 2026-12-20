@@ -16,3 +16,15 @@ fp|看著右手邊的人，說出你最近注意到他的一個優點。|Look at
 f|每個人說說：今天有沒有誰讓你覺得被照顧到？|Each person: was there someone today who made you feel looked after?
 fp|同時說出你現在最想吃的東西，看看有沒有人跟你一樣。|On three, everyone says the food they want most right now. See who matches.
 fp|輪流用英文說一句話：「Today I feel ___ because ___.」|Take turns finishing this sentence: "Today I feel ___ because ___."
+fp|說出一個今天你想感謝的小事，不用是人。|Name one small thing you are thankful for today. It does not have to be a person.
+fp|每個人用手勢演出「今天的心情」，其他人猜猜是什麼。|Act out your mood today with a gesture and let the others guess it.
+fp|大家用一句話說出這個星期最想重來一次的時刻。|Each person says in one sentence the moment of this week they would most like to redo.
+fp|每個人說出一個「今天被忽略掉的小美好」。|Each person shares one small good thing that today nearly slipped past.
+fp|用三個詞形容最近的生活，然後挑一個詞說明原因。|Describe your life lately in three words, then explain one of them.
+fp|大家同時指向房間裡最讓你覺得安心的東西。|Everyone point to the thing in the room that makes you feel most at ease.
+fp|輪流說出一個你最近學到的小知識，越冷門越好。|Take turns sharing a small fact you learned recently. The more obscure the better.
+fp|每個人用一個天氣來比喻自己現在的狀態。|Each person compares their current state to a kind of weather.
+f|今天有誰讓你覺得很溫暖？他做了什麼？|Who made you feel warm today, and what did they do?
+p|每個人說出一個今天讓你好奇的問題。|Each person shares one question that made you curious today.
+fp|閉上眼睛深呼吸三次，然後說出你現在最想吃的東西。|Close your eyes and take three deep breaths, then name what you most want to eat right now.
+fp|輪流說出一件今天「做得還不錯」的小事。|Take turns naming one thing that went okay for you today.

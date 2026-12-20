@@ -1,5 +1,5 @@
 /* 由 build_all.py 產生，請勿手改 */
-const VERSION = "edu-games-d39930412c";
+const VERSION = "edu-games-2023e832ac";
 const PRECACHE = [
   "./",
   "chinese-idiom/",

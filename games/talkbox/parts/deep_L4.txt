@@ -50,3 +50,62 @@ f|q|如果有一天你要去很遠的地方生活，你最想帶著我們家的�
 f|vote|做自己想做的事，比讓爸爸媽媽放心更重要。|Doing what you want matters more than putting your parents at ease.
 f|vote|大人也會一直學習和改變。|Adults keep learning and changing too.
 f|vote|一個家不用什麼都一樣，也可以很親近。|A family does not have to be the same in everything to be close.
+fp|q|你覺得人生中最重要的三個選擇，分別是什麼？你現在面對的是哪一個？|What do you think are the three most important choices in a life? Which one are you facing now?
+fp|q|你覺得「有意義的一天」需要具備什麼？|What does a meaningful day need to have?
+fp|q|如果你只剩一年可以自由運用，你會改變什麼？|If you had one free year to use as you pleased, what would you change?
+fp|q|你覺得自己最想被記得的，是哪一種特質？|What quality do you most want to be remembered for?
+fp|q|有哪一個經驗，讓你對「什麼才重要」有了新的看法？|What experience changed your view of what truly matters?
+fp|q|你覺得自己現在正在成為什麼樣的人？你喜歡嗎？|Who do you feel you are becoming right now? Do you like that person?
+fp|q|你覺得人為什麼需要夢想？沒有夢想的人生會怎麼樣？|Why do you think people need dreams? What would life without them be like?
+fp|q|你覺得有哪一件事，是你一生都想持續做下去的？|Is there something you want to keep doing for your whole life?
+fp|q|你有沒有一次因為做了某件事，覺得「這才是我」？|Was there a time you did something and felt "this is really me"?
+fp|q|你覺得失敗教會你最重要的一件事是什麼？|What is the most important thing failure has taught you?
+fp|q|如果可以把一句話留給未來的後代，你會寫什麼？|If you could leave one sentence to future generations, what would it be?
+fp|q|你覺得人是為了什麼而活？你現在的答案是什麼？|What do you think people live for? What is your answer right now?
+fp|q|你認為「足夠」是什麼感覺？你現在有「足夠」了嗎？|What does "enough" feel like to you? Do you have enough now?
+fp|q|你覺得自己的哪一部分，是不管環境怎麼變都不會變的？|What part of you stays the same no matter how your surroundings change?
+fp|q|你有沒有一件事，是你希望自己在八十歲時回頭看會覺得驕傲？|What do you hope to feel proud of when you look back at eighty?
+fp|q|你覺得你的生命裡，哪一個人讓你成為更好的人？|Who in your life has helped you become a better person?
+fp|q|你認為當一個人說「我想過自己的人生」時，他真正想要什麼？|When someone says "I want to live my own life", what do you think they really want?
+fp|q|你覺得「放下」是什麼意思？你有哪一件事正在學著放下？|What does letting go mean to you? Is there something you are learning to let go of?
+fp|vote|每個人都需要一件超越自己的事來投入。|Everyone needs something bigger than themselves to commit to.
+fp|vote|人生的意義是自己創造的，不是被找到的。|The meaning of life is made by you, not found.
+fp|vote|成為一個好人，比成為一個成功的人更重要。|Being a good person matters more than being a successful one.
+p|q|如果你的人生是一本書，目前這一章的名字會是什麼？|If your life were a book, what would the current chapter be called?
+p|q|你覺得自己是在追求一件事，還是在逃離一件事？|Do you feel you are chasing something or running from something?
+p|q|你覺得中年或這個階段的你，最想問年輕時的自己什麼？|What would you most like to ask your younger self?
+p|q|你這一生中，有沒有一個決定讓你放棄了某一種人生？你想過那個人生嗎？|Has a decision of yours closed off a whole kind of life? Do you ever think about it?
+p|q|你覺得「穩定」和「自由」，你現在比較需要哪一個？|Do you need stability or freedom more right now?
+p|q|你覺得自己的使命，可能是什麼？|What might your calling be?
+p|q|你覺得哪一個角色最束縛你，哪一個最成就你？|Which of your roles holds you back most, and which fulfills you most?
+p|q|如果你不需要向任何人證明自己，你會做什麼？|If you did not need to prove yourself to anyone, what would you do?
+p|q|你覺得在你身上，哪一種善意是別人沒有發現的？|What kindness in you has gone unnoticed by others?
+p|q|你覺得有哪一個習慣或想法，其實是從家人那裡繼承的？|Which habit or belief of yours was inherited from your family?
+p|q|你覺得一個人到什麼時候，才算真正長大？|When do you think a person truly grows up?
+p|q|你覺得過去最大的轉折，是因為選擇，還是因為遇見？|Was your biggest turning point caused by a choice or by an encounter?
+p|q|如果可以重新選一次，你還會成為現在的你嗎？|If you could choose again, would you become who you are now?
+p|q|你覺得自己最需要和哪一部分的自己和解？|Which part of yourself do you most need to make peace with?
+p|q|你覺得一個人的一生，需要留下什麼才算沒有白活？|What does a person need to leave behind for life to count?
+p|q|你有沒有一個一直沒有對任何人說過的夢？|Do you have a dream you have never told anyone?
+p|q|你覺得哪一種孤獨是有價值的？|Which kind of solitude do you think is valuable?
+p|q|你覺得你和你的父母，在人生路上最不同的選擇是什麼？|What is the biggest difference between your life choices and your parents'?
+p|vote|真正的自由是可以對一件事說不。|Real freedom is being able to say no to something.
+p|vote|一個人的價值，和他的收入沒有關係。|A person's worth has nothing to do with their income.
+p|vote|我會為了自己的理想，放棄安穩的生活。|I would give up a comfortable life for my ideals.
+f|q|你覺得長大以後，你最想變成什麼樣子的人？|What kind of person do you most want to be when you grow up?
+f|q|你覺得「幸福」是什麼？現在的你有幸福嗎？|What is happiness to you? Do you have it now?
+f|q|你覺得人為什麼要上學、要學這麼多東西？|Why do you think people go to school and learn so many things?
+f|q|你有沒有一個想幫助別人的夢想？|Do you have a dream of helping others?
+f|q|如果你可以教爸爸媽媽一件事，你會教什麼？|If you could teach us one thing, what would it be?
+f|q|你覺得做一件好事，不被人知道也沒關係嗎？|Is it okay to do a good deed that nobody ever knows about?
+f|q|你覺得最能代表你的一件事，是什麼？|What is the one thing that best represents you?
+f|q|你想對十年後的自己說什麼？|What would you say to yourself ten years from now?
+f|q|你有沒有一件事，不管別人怎麼說都想堅持做下去？|Is there something you want to keep doing no matter what others say?
+f|q|你覺得我們一家人在一起最重要的是什麼？|What do you think matters most about being together as a family?
+f|q|你覺得「長大」會失去什麼，又會得到什麼？|What do you think you lose and gain by growing up?
+f|q|你覺得世界上有什麼問題，是你長大想幫忙解決的？|What problem in the world would you like to help solve when you grow up?
+f|q|你覺得自己最特別的地方是什麼？|What do you think is most special about you?
+f|q|你想從爸爸媽媽那裡得到什麼樣的支持，才能放心去追夢？|What support do you want from us so you can chase your dreams with confidence?
+f|q|你覺得人生裡哪一件事，會比成績更重要？|What in life do you think matters more than grades?
+f|vote|每個人長大都應該有一個自己的夢想。|Everyone should have a dream of their own when they grow up.
+f|vote|做一件對的事，比做一件讓大家開心的事重要。|Doing the right thing matters more than pleasing everyone.

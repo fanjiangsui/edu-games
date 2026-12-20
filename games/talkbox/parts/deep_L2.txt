@@ -34,3 +34,70 @@ p|vote|錢到了一定程度之後，就不會讓人更快樂了。|Beyond a cer
 fp|vote|「我只是說實話」，不能當作傷人的理由。|"I'm just being honest" is no excuse for hurting someone.
 f|vote|零用錢應該用做家事來換。|Allowance should be earned by doing chores.
 fp|vote|從小被管得很嚴，長大比較容易成功。|Strict parenting helps you succeed later in life.
+fp|q|你覺得誠實和體貼有時候會衝突嗎？舉一個例子。|Do you think honesty and kindness sometimes conflict? Give an example.
+fp|q|如果只能保留一種自由，你會選時間自由、金錢自由，還是選擇的自由？|If you could keep only one kind of freedom, would it be freedom of time, money, or choice?
+fp|q|你覺得「公平」和「一視同仁」是同一件事嗎？|Do you think fairness and treating everyone the same are the same thing?
+fp|q|你有沒有因為堅持原則而付出過代價？值得嗎？|Have you ever paid a price for sticking to a principle? Was it worth it?
+fp|q|你相信努力一定有回報嗎？你有沒有看過例外？|Do you believe effort always pays off? Have you seen exceptions?
+fp|q|在你心裡，朋友之間最不能碰的底線是什麼？|What is the line you feel friends should never cross?
+fp|q|如果撿到一個裝滿現金的錢包，附近沒有人，你會怎麼做？|If you found a wallet full of cash with nobody around, what would you do?
+fp|q|你覺得「原諒」是為了對方，還是為了自己？|Is forgiving someone for their sake or for your own?
+fp|q|你覺得人需要為自己的快樂負責到什麼程度？|How much do you think a person is responsible for their own happiness?
+fp|q|你比較欣賞敢冒險的人，還是穩穩走的人？為什麼？|Do you admire risk-takers or steady walkers more? Why?
+fp|q|有沒有一個你以前相信、現在卻不再相信的道理？|Is there something you used to believe that you no longer do?
+fp|q|如果必須在「被喜歡」和「被尊重」之間選一個，你選哪個？|If you had to choose between being liked and being respected, which would you pick?
+fp|q|你覺得一個人的價值，是由他做了什麼，還是由他是誰來決定？|Is a person's worth defined by what they do or by who they are?
+fp|q|你會為了朋友說一個小小的謊嗎？到什麼程度你就不會了？|Would you tell a small lie for a friend? Where would you draw the line?
+fp|q|你覺得「成熟」是什麼？你自己有沒有一刻覺得自己成熟了？|What does maturity mean to you? Was there a moment you felt you had it?
+fp|q|如果你可以改變世界上一個規則，你會改哪一個？|If you could change one rule in the world, which would it be?
+fp|q|你覺得錢能買到的最重要的東西是什麼？買不到的呢？|What is the most important thing money can buy, and what can it never buy?
+fp|q|當你和重要的人意見不同時，你通常會先退一步，還是先說清楚？|When you disagree with someone important, do you usually step back or speak up first?
+fp|q|你覺得「做自己」和「顧及別人」，該怎麼拿捏才剛好？|How do you balance being yourself with considering others?
+fp|q|有沒有哪一件事，大家都說應該這樣做，你卻覺得不一定？|Is there something everyone says you should do that you are not sure about?
+fp|q|你認為一個人的運氣和努力，哪一個對人生影響更大？|Which shapes a life more, luck or effort?
+fp|q|你比較重視結果，還是過程？舉一個你這樣想的例子。|Do you care more about results or the process? Give an example.
+fp|q|你覺得幫助別人時，應該期待回報嗎？|When you help someone, should you expect something back?
+fp|q|如果一個朋友一直遲到，你會直接說，還是默默接受？|If a friend is always late, would you say something or quietly accept it?
+fp|q|你覺得「簡單的生活」和「有成就的生活」可以同時擁有嗎？|Can you have both a simple life and an accomplished one?
+fp|q|你覺得守信用最難的地方是什麼？|What is the hardest part of keeping your word?
+fp|q|你心裡有沒有一個人，是你想成為那樣的人？他哪一點讓你嚮往？|Is there someone you want to become like? What do you admire about them?
+fp|q|你認為「隱私」在關係裡到底該有多少？|How much privacy should there be inside a close relationship?
+fp|q|如果你可以讓所有人都學會一種能力，你會選哪一種？|If you could teach everyone one ability, what would it be?
+fp|q|你比較怕後悔做了，還是後悔沒做？|Do you fear regretting what you did or what you did not do?
+fp|vote|說真話比讓對方開心更重要。|Telling the truth matters more than making someone happy.
+fp|vote|大部分的人本質上是善良的。|Most people are good at heart.
+fp|vote|為了長遠的目標，可以犧牲現在的享受。|It is fine to give up present enjoyment for a long-term goal.
+fp|vote|有些事情就算大家都做，也不代表是對的。|Just because everyone does something does not make it right.
+fp|vote|一個人的成就比他的品格更重要。|A person's achievements matter more than their character.
+p|q|如果你的好朋友做了一件你不認同的事，你會直接告訴他嗎？|If a close friend did something you disagree with, would you tell them directly?
+p|q|你覺得在工作和生活之間，真正的界線應該畫在哪裡？|Where do you think the real line between work and life should be drawn?
+p|q|你願意為了一份更有意義的工作，接受少一點薪水嗎？少多少會讓你猶豫？|Would you take less pay for more meaningful work? How much less would make you hesitate?
+p|q|你覺得「事業成功」對你來說是什麼樣子？它和別人的定義一樣嗎？|What does career success look like to you? Is it the same as others' definition?
+p|q|你相信「人會變」，還是「江山易改本性難移」？|Do you believe people change, or that a leopard cannot change its spots?
+p|q|當你看到同事或朋友被不公平對待，你通常會怎麼反應？|When you see a friend or colleague treated unfairly, how do you usually react?
+p|q|你覺得跟價值觀不同的人相處，最需要的是什麼？|What do you think matters most when spending time with people whose values differ from yours?
+p|q|在一段長久的關係裡，你覺得最重要的三件事是什麼？|What are the three most important things in a long-term relationship?
+p|q|你有沒有為了維持和諧，吞下過一句想說的話？後來怎麼了？|Have you swallowed something you wanted to say to keep the peace? What happened later?
+p|q|你覺得「安全感」是靠自己給，還是靠別人給？|Is a sense of security something you give yourself or receive from others?
+p|q|如果你的收入突然翻倍，你的生活會改變最多的是哪一塊？|If your income suddenly doubled, which part of your life would change the most?
+p|q|你覺得人生中最不應該妥協的事是什麼？|What is the one thing in life you should never compromise on?
+p|q|你覺得年輕的時候吃苦，是必要的嗎？|Do you think hardship in youth is necessary?
+p|q|你覺得孝順和做自己，有可能同時做到嗎？|Is it possible to be both a dutiful child and yourself?
+p|vote|婚姻或長期伴侶關係，需要共同的人生目標。|A long-term partnership needs shared life goals.
+p|vote|工作只是賺錢的方式，不需要從中找到意義。|Work is just a way to earn money and need not carry meaning.
+p|vote|我更願意要一個穩定的生活，而不是一個精彩但不確定的人生。|I would rather have a stable life than an exciting but uncertain one.
+f|q|你覺得做錯事的時候，最重要的是做什麼？|When you do something wrong, what do you think matters most to do next?
+f|q|如果有人在欺負別人，你覺得自己會怎麼做？|If someone is bullying another person, what do you think you would do?
+f|q|你覺得「勇敢」是不害怕，還是害怕還是去做？|Is being brave not feeling afraid, or doing it while afraid?
+f|q|你覺得考試成績和用功程度，哪一個更重要？|Which matters more, test scores or how hard you tried?
+f|q|你覺得家裡有哪一條規則是合理的？哪一條你覺得可以再討論？|Which of our family rules seems fair to you, and which would you like to discuss?
+f|q|如果朋友叫你一起做一件你覺得不太對的事，你會怎麼說？|If a friend asks you to do something that feels wrong, what would you say?
+f|q|你覺得說實話有時候為什麼很難？|Why do you think telling the truth is sometimes hard?
+f|q|你覺得「公平」在家裡是什麼樣子？|What does fairness look like at home?
+f|q|你覺得爸爸媽媽有沒有哪一點，是你想自己長大後也這樣做的？|What is one thing your parents do that you want to do too when you grow up?
+f|q|你覺得錢是怎麼來的？你會怎麼運用自己的零用錢？|Where do you think money comes from? How do you use your allowance?
+f|q|你覺得朋友之間，比起一起玩，更重要的是什麼？|Besides having fun together, what matters most between friends?
+f|q|你會怎麼安慰一個心情不好的朋友？|How would you comfort a friend who is feeling down?
+f|vote|輸贏沒有那麼重要，玩得開心才重要。|Winning or losing matters less than having fun.
+f|vote|做錯事被原諒，比不做錯事更讓人難忘。|Being forgiven for a mistake can be more memorable than never making one.
+f|vote|有時候幫助別人，比做自己的事更重要。|Sometimes helping others matters more than doing your own thing.

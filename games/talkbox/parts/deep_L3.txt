@@ -33,3 +33,70 @@ fp|vote|一個人難過的時候，最好給他空間，而不是一直問。|Wh
 f|vote|哭不是軟弱，是一種表達。|Crying is not weakness. It is a form of expression.
 p|vote|再親近的人，也不需要把所有事都說出來。|Even the closest people do not need to know everything.
 p|vote|長大以後，比較難交到真心的朋友。|It gets harder to make real friends as you grow up.
+fp|q|最近有沒有哪一件事，你一直放在心裡沒有說出口？|Is there something lately you have kept inside and not said out loud?
+fp|q|你覺得自己最需要被誰理解？你希望他理解什麼？|Who do you most want to be understood by, and what do you want them to understand?
+fp|q|有哪一種情緒，是你最不擅長面對的？|Which emotion do you find hardest to face?
+fp|q|你有沒有一次因為太在乎一件事，而反而搞砸了？|Have you ever cared so much about something that you ended up spoiling it?
+fp|q|你最近一次覺得被忽略是什麼時候？你當時怎麼反應？|When did you last feel overlooked, and how did you react?
+fp|q|有哪一個時刻，讓你覺得「我被好好愛著」？|What moment made you feel truly loved?
+fp|q|你有沒有說過一句話，說完立刻後悔？|Have you ever said something you regretted right away?
+fp|q|你覺得自己哭的時候，最希望旁邊的人怎麼做？|When you cry, what do you most want the people near you to do?
+fp|q|你有沒有一個一直想說「對不起」或「謝謝」，卻還沒說的人？|Is there someone you have long wanted to say sorry or thank you to but have not?
+fp|q|有沒有哪一次，你很羨慕別人？羨慕的其實是什麼？|When did you last envy someone, and what did you really envy?
+fp|q|當你覺得壓力很大時，身體或行為上會出現什麼訊號？|When stress is high, what signs show up in your body or behavior?
+fp|q|你有沒有過「明明很累，卻停不下來」的時期？|Have you had a period when you were exhausted but could not stop?
+fp|q|你最怕失去的是什麼？這個害怕讓你做了什麼？|What do you fear losing most, and what has that fear led you to do?
+fp|q|你覺得自己有哪一次，其實比表面上看起來更脆弱？|When were you more fragile than you looked?
+fp|q|你覺得被誤會是什麼感覺？你通常會解釋，還是算了？|How does being misunderstood feel to you? Do you usually explain or let it go?
+fp|q|有沒有一個人，你和他之間有一段沒有講開的距離？|Is there someone with whom you share an unspoken distance?
+fp|q|你最近有沒有為自己做過一件好好照顧自己的事？|Have you done something lately to take good care of yourself?
+fp|q|當你生氣的時候，真正藏在背後的感受通常是什麼？|When you are angry, what feeling usually lies underneath?
+fp|q|你有沒有過很想要被需要的感覺？|Have you ever strongly wanted to be needed?
+fp|q|你最近一次真正放鬆下來是什麼時候？那時候發生了什麼？|When did you last truly relax, and what was happening?
+fp|q|有沒有一件事，你很想和某個人和解，但不知道怎麼開始？|Is there something you want to make peace with someone about but do not know how to start?
+fp|q|如果可以對十年前害怕的自己說一句話，你會說什麼？|If you could say one thing to your frightened self of ten years ago, what would it be?
+fp|q|你覺得「我沒事」這句話，你一年裡說了多少次是真的？|How often in a year is your "I am fine" actually true?
+fp|q|有哪一首歌或哪一部電影，曾經在你很需要的時候陪過你？|Which song or film kept you company when you needed it?
+fp|q|你有沒有過覺得自己不夠好的時刻？那個聲音是怎麼說的？|Have you felt not good enough? What did that voice say?
+fp|q|你覺得被人看見你的哪一面，會讓你覺得最不安？|Which side of yourself would feel most unsettling to be seen?
+fp|q|你覺得和一個人真正親近，需要多久？需要什麼？|How long does it take to become truly close to someone, and what does it need?
+fp|q|有沒有一次，你原本以為會很糟，結果意外地被接住了？|Was there a time you expected the worst but were unexpectedly caught and supported?
+fp|q|你覺得說出自己的需要，對你來說容易嗎？|Is it easy for you to say what you need?
+fp|q|你想要別人在你難過的時候，陪著你，還是給你一點空間？|When you are sad, do you want people to stay with you or give you space?
+fp|vote|我比較容易為別人的事難過，勝過為自己的事。|I am more easily upset by others' troubles than my own.
+fp|vote|我常常把情緒藏起來，不讓人看到。|I often hide my feelings so people do not see them.
+fp|vote|被需要的感覺，比被愛的感覺更讓我安心。|Feeling needed reassures me more than feeling loved.
+fp|vote|有些對不起，永遠說不出口也沒關係。|It is okay if some apologies are never said.
+p|q|你覺得工作或生活裡，哪一件事最消耗你的情緒？|What at work or in life drains your emotions the most?
+p|q|你有沒有過一段關係，結束了還是常常想起？|Is there a relationship that ended but you still think of often?
+p|q|你覺得在關係裡，你最容易委屈自己的地方是哪裡？|Where in relationships do you tend to shortchange yourself most?
+p|q|你有沒有過一個瞬間，突然發現自己和以前的自己不一樣了？|Was there a moment you suddenly realized you were different from before?
+p|q|你覺得自己在伴侶或親密朋友面前，最容易露出什麼樣子？|What side of yourself shows up most around a partner or close friend?
+p|q|你最近一次感到孤單是什麼時候？是什麼讓你有這種感覺？|When did you last feel lonely, and what brought it on?
+p|q|你覺得有哪一種愛的表現方式，最讓你感動？|Which way of showing love moves you most?
+p|q|你有沒有因為忙碌，漸漸疏遠了一個重要的人？|Have you drifted from someone important because you were busy?
+p|q|你曾經為了什麼事，哭得最久？現在回頭看有什麼不同？|What did you cry about the longest, and how does it look to you now?
+p|q|你覺得自己最需要被原諒的一件事是什麼？|What do you most need to be forgiven for?
+p|q|你有沒有一個一直放不下的「如果當初」？|Is there an "if only" you have never let go of?
+p|q|如果你的情緒有一個顏色，最近是什麼顏色？|If your mood had a color lately, what would it be?
+p|q|在你最低潮的時候，是什麼讓你撐過去？|What got you through your lowest times?
+p|q|你覺得面對失去，最需要的是時間，還是陪伴？|When facing loss, do you need time more or company more?
+p|q|你有沒有一件事，是你嘴上說不在意，其實很在意？|Is there something you say you do not care about but actually do?
+p|vote|分手後還能當朋友是不太可能的。|Staying friends after a breakup is unlikely.
+p|vote|我寧可被誠實地傷害，也不要被善意地欺騙。|I would rather be hurt by honesty than comforted by a kind lie.
+f|q|你有沒有哪一天心情很不好，但沒有跟我們說？|Was there a day you felt really bad but did not tell us?
+f|q|當你很生氣的時候，你希望我們怎麼做？|When you are very angry, what do you want us to do?
+f|q|你有沒有覺得爸爸媽媽有時候不太懂你？是哪一種時候？|Do you sometimes feel we do not understand you? When?
+f|q|你最難過的一次是什麼？那時候你希望有人對你說什麼？|When were you saddest, and what did you hope someone would say?
+f|q|你在學校有沒有一個很想有人懂的煩惱？|Is there a worry at school you wish someone understood?
+f|q|你有沒有做錯事怕我們生氣，不敢說的時候？|Have you ever done something wrong and been afraid to tell us?
+f|q|你覺得我們哪一次的陪伴，讓你覺得最安心？|When did our company make you feel safest?
+f|q|你有沒有覺得被拿來和別人比較？那是什麼感覺？|Have you felt compared to others? How did that feel?
+f|q|你覺得什麼時候，你最想被抱一下？|When do you most want a hug?
+f|q|有沒有一件事，你希望我們不要再說或不要再做？|Is there something you wish we would stop saying or doing?
+f|q|你最近有沒有擔心什麼？你想要我們怎麼幫你？|What are you worried about lately, and how can we help?
+f|q|你有沒有覺得爸爸媽媽太忙，沒有時間陪你？|Do you ever feel we are too busy to be with you?
+f|q|我們有沒有哪一次讓你很驕傲？你還記得是什麼嗎？|Is there a time we made you proud? Do you remember it?
+f|vote|我有時候會假裝沒事，不想讓爸爸媽媽擔心。|Sometimes I pretend I am fine so my parents will not worry.
+f|vote|被抱一下，比聽很多道理更有用。|A hug can help more than a lot of advice.
+f|vote|吵架之後，我希望先有人說對不起。|After a fight, I hope someone says sorry first.
